@@ -1,5 +1,24 @@
 [
   {
+    "slug": "worldcam-globe-todas-as-cameras-do-planeta-em-3d",
+    "title": "WorldCam Globe: O Mapa 3D que Transmite 200.000 Câmeras e Satélites ao Vivo",
+    "description": "Explore um globo tridimensional em código aberto que reúne transmissões de rua, radar de voos comerciais, tráfego de cargueiros oceânicos e órbita da ISS em tempo real.",
+    "date": "2026-12-01",
+    "category": "DevTools & Ferramentas",
+    "tags": [
+      "WebGL",
+      "Three.js",
+      "OpenSource",
+      "JavaScript",
+      "Mapas"
+    ],
+    "author": "Luis Carvalho",
+    "readTime": "5 min de leitura",
+    "githubRepo": "vasturiano/globe.gl",
+    "stars": "42.8k",
+    "content": "Imagine abrir o navegador e poder rotacionar o planeta Terra em 3D, dar zoom em Tóquio, Times Square ou Londres e assistir câmeras públicas de rua transmitindo em 4K no exato momento da navegação.\n\nO **WorldCam Globe** utiliza bibliotecas de visualização espacial baseadas em WebGL e Three.js para plotar mais de **200.000 fontes de dados públicos** em uma única interface tridimensional sem travamentos e com latência de apenas 0.4s.\n\n---\n\n### As 4 Camadas de Monitoramento em Tempo Real\n\n1. **Câmeras Públicas Urbanas**: Milhares de feeds de vídeo de alta resolução transmitindo cruzamentos, praias, avenidas e pontos turísticos do mundo todo.\n2. **Tráfego Aéreo Comercial (ADS-B)**: Todos os aviões comerciais em voo com dados precisos de altitude, modelo da aeronave, velocidade e rota traçada em 3D.\n3. **Radar Marítimo & Cabos Submarinos**: Navios cargueiros navegando oceanos em tempo real com mapas interativos da infraestrutura submarina de internet que conecta os continentes.\n4. **Órbita Espacial & Constelações**: Acompanhe a trajetória da Estação Espacial Internacional (ISS) a 418 km de altitude e o enxame de satélites Starlink cortando a atmosfera terrestre.\n\n---\n\n### Como Incorporar um Globo 3D no seu Projeto\n\nA mágica por trás dessa visualização é acessível a qualquer desenvolvedor front-end através do componente de código aberto `globe.gl`.\n\n```bash\n# Instalação rápida via npm ou pnpm\nnpm install globe.gl three\n```\n\n#### Exemplo em JavaScript Puro:\n\n```javascript\nimport Globe from 'globe.gl';\n\nconst myGlobe = Globe()\n  .globeImageUrl('//unpkg.com/three-globe/example/img/earth-night.jpg')\n  .pointsData(liveCamerasArray)\n  .pointAltitude('altitude')\n  .pointColor(() => '#34D399')\n  .onPointClick(camera => window.open(camera.streamUrl, '_blank'))\n  (document.getElementById('globeViz'));\n```\n\n---\n\n### Veredito DevRemoto\n\nAlém de ser uma das explorações visuais mais impressionantes da web moderna, o projeto prova o poder do WebGL moderno para manipular grandes volumes de coordenadas geográficas no cliente sem exigir servidores pesados de renderização."
+  },
+  {
     "slug": "uptime-kuma-monitor",
     "title": "Uptime Kuma: A Ferramenta Open-Source que Transforma o Dia a Dia Dev",
     "description": "Painel bonito de monitoramento e página de status pública via Docker",
@@ -670,25 +689,6 @@
     "githubRepo": "diwenne/openreply",
     "stars": "8.4k",
     "content": "Quem produz conteúdo para o Instagram sabe que plataformas de automação de DM como o ManyChat cobram mensalidades caras que escalam rapidamente conforme sua lista de contatos cresce.\n\nO **OpenReply** é uma solução completa de código aberto que faz exatamente o que criadores e empresas precisam: monitora comentários de posts e Reels em tempo real e entrega links e materiais no Direct via Meta Graph API oficial, com custo de software zerado.\n\n---\n\n### Por que o OpenReply é Essencial?\n\n1. **Dobra o Alcance Algorítmico**: Quando um usuário comenta uma palavra-chave (ex: *\"VAGA\"*), o robô publica uma resposta pública no comentário e envia uma mensagem no inbox privado. Esse duplo sinal de interação avisa ao algoritmo do Instagram que o post tem alto engajamento.\n2. **Zero Taxa por Contato**: Enquanto serviços pagos cobram taxas extras se você passar de 5.000 seguidores, no OpenReply você roda na sua própria infraestrutura sem limites artificiais.\n3. **Painel Visual com Campanhas**: Crie gatilhos com respostas rotativas para evitar detecção de spam e acompanhe taxas de conversão de cliques por link.\n\n---\n\n### Veredito DevRemoto\n\nSe você usa ou pretende usar automação de Direct no Instagram para crescer seu projeto ou atrair leads, o OpenReply é a ferramenta que devolve o controle da sua audiência para as suas mãos."
-  },
-  {
-    "slug": "worldcam-globe-todas-as-cameras-do-planeta-em-3d",
-    "title": "WorldCam Globe: O Mapa 3D que Transmite 200.000 Câmeras e Satélites ao Vivo",
-    "description": "Explore um globo tridimensional em código aberto que reúne transmissões de rua, radar de voos comerciais, tráfego de cargueiros oceânicos e órbita da ISS em tempo real.",
-    "date": "2026-11-12",
-    "category": "DevTools & Ferramentas",
-    "tags": [
-      "WebGL",
-      "Three.js",
-      "OpenSource",
-      "JavaScript",
-      "Mapas"
-    ],
-    "author": "Luis Carvalho",
-    "readTime": "5 min de leitura",
-    "githubRepo": "vasturiano/globe.gl",
-    "stars": "42.8k",
-    "content": "Imagine abrir o navegador e poder rotacionar o planeta Terra em 3D, dar zoom em Tóquio, Times Square ou Londres e assistir câmeras públicas de rua transmitindo em 4K no exato momento da navegação.\n\nO **WorldCam Globe** utiliza bibliotecas de visualização espacial baseadas em WebGL e Three.js para plotar mais de **200.000 fontes de dados públicos** em uma única interface tridimensional sem travamentos e com latência de apenas 0.4s.\n\n---\n\n### As 4 Camadas de Monitoramento em Tempo Real\n\n1. **Câmeras Públicas Urbanas**: Milhares de feeds de vídeo de alta resolução transmitindo cruzamentos, praias, avenidas e pontos turísticos do mundo todo.\n2. **Tráfego Aéreo Comercial (ADS-B)**: Todos os aviões comerciais em voo com dados precisos de altitude, modelo da aeronave, velocidade e rota traçada em 3D.\n3. **Radar Marítimo & Cabos Submarinos**: Navios cargueiros navegando oceanos em tempo real com mapas interativos da infraestrutura submarina de internet que conecta os continentes.\n4. **Órbita Espacial & Constelações**: Acompanhe a trajetória da Estação Espacial Internacional (ISS) a 418 km de altitude e o enxame de satélites Starlink cortando a atmosfera terrestre.\n\n---\n\n### Como Incorporar um Globo 3D no seu Projeto\n\nA mágica por trás dessa visualização é acessível a qualquer desenvolvedor front-end através do componente de código aberto `globe.gl`.\n\n```bash\n# Instalação rápida via npm ou pnpm\nnpm install globe.gl three\n```\n\n#### Exemplo em JavaScript Puro:\n\n```javascript\nimport Globe from 'globe.gl';\n\nconst myGlobe = Globe()\n  .globeImageUrl('//unpkg.com/three-globe/example/img/earth-night.jpg')\n  .pointsData(liveCamerasArray)\n  .pointAltitude('altitude')\n  .pointColor(() => '#34D399')\n  .onPointClick(camera => window.open(camera.streamUrl, '_blank'))\n  (document.getElementById('globeViz'));\n```\n\n---\n\n### Veredito DevRemoto\n\nAlém de ser uma das explorações visuais mais impressionantes da web moderna, o projeto prova o poder do WebGL moderno para manipular grandes volumes de coordenadas geográficas no cliente sem exigir servidores pesados de renderização."
   },
   {
     "slug": "pack-3-agentes-ia-substitui-agencia-marketing",

@@ -1,7 +1,7 @@
 ---
 title: "WorldCam Globe: O Mapa 3D que Transmite 200.000 Câmeras e Satélites ao Vivo"
 description: "Explore um globo tridimensional em código aberto que reúne transmissões de rua, radar de voos comerciais, tráfego de cargueiros oceânicos e órbita da ISS em tempo real."
-date: "2026-11-12"
+date: "2026-12-01"
 category: "DevTools & Ferramentas"
 tags: ["WebGL","Three.js","OpenSource","JavaScript","Mapas"]
 author: "Luis Carvalho"
