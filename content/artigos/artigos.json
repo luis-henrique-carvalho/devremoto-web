@@ -1,5 +1,23 @@
 [
   {
+    "slug": "mister-download-rust",
+    "title": "Mister Download Manager: A Ferramenta Open-Source que Transforma o Dia a Dia Dev",
+    "description": "Suporta HTTP, torrents, pausa segura e extensão nativa",
+    "date": "2026-12-04",
+    "category": "DevTools & Ferramentas",
+    "tags": [
+      "DevTools",
+      "OpenSource",
+      "Produtividade",
+      "Tecnologia"
+    ],
+    "author": "Luis Carvalho",
+    "readTime": "4 min de leitura",
+    "githubRepo": "anefzaoui/misterdownloadmanager",
+    "stars": "21.0k",
+    "content": "No ecossistema de tecnologia moderno, ferramentas de código aberto e soluções comunitárias têm substituído softwares comerciais caros com vantagens claras: transparência, velocidade e privacidade.\n\nO **Mister Download Manager** é um excelente exemplo dessa transformação.\n\n---\n\n### Principais Recursos e Benefícios\n\n* **01**: ⚡ Baixa arquivos grandes até 5x mais rápido que o navegador\n* **02**: 🧲 Suporte completo a magnet links e arquivos torrent\n* **03**: 🧩 Extensão oficial para Chrome, Firefox, Edge e Brave\n* **04**: 🆓 Código aberto sem propagandas, trial nem assinatura\n\n---\n\n### Como Começar\n\nPara explorar e testar o projeto no seu ambiente:\n\n```bash\n# Acesse o repositório oficial no GitHub\ngit clone https://github.com/anefzaoui/misterdownloadmanager.git\ncd $(basename \"anefzaoui/misterdownloadmanager\")\n```\n\n---\n\n### Veredito DevRemoto\n\nMais uma solução essencial mapeada pelo radar do DevRemoto para quem busca produtividade, autonomia e ferramentas profissionais gratuitas."
+  },
+  {
     "slug": "phonebox-desk-panel",
     "title": "PhoneBox: A Ferramenta Open-Source que Transforma o Dia a Dia Dev",
     "description": "124 widgets para monitorar PC, áudio e sessões de IA sem root",
