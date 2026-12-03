@@ -1,0 +1,319 @@
+{
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T14:02:00.000Z",
+  "dateLabel": "03.dez",
+  "count": 8,
+  "hook": {
+    "angle": "brand-anchor",
+    "headline": "iFood, Caju, CI&T e +5 techs contratando remoto hoje.",
+    "lead": "Curadoria sem híbrido disfarçado. Oito vagas abertas de Júnior a Especialista para trabalhar de qualquer cidade do Brasil."
+  },
+  "uniqueStacks": [
+    "Kotlin / C#",
+    "Angular / RN",
+    "Python / IA",
+    "Cybersecurity"
+  ],
+  "senioritySummary": "Júnior → Especialista",
+  "jobs": [
+    {
+      "url": "https://caju.gupy.io/job/eyJqb2JJZCI6MTI5NzM4MzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "company": "Caju",
+      "handle": "@caju",
+      "title": "Pessoa Desenvolvedora Back-End Sênior",
+      "seniority": "Sênior",
+      "stacks": [
+        "Kotlin / Java",
+        "Kafka",
+        "AWS / K8s"
+      ],
+      "category": "Back-End & Engenharia",
+      "source": "Gupy",
+      "postedAt": "2026-12-02",
+      "isRecognized": true,
+      "score": 47.42
+    },
+    {
+      "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTI5NzQwOTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "company": "FCamara",
+      "handle": "@fcamara",
+      "title": "Desenvolvedor(a) Backend .NET - Pleno",
+      "seniority": "Pleno",
+      "stacks": [
+        "C# / .NET",
+        "AWS / Azure",
+        "Kafka / Docker"
+      ],
+      "category": "Back-End & Engenharia",
+      "source": "Gupy",
+      "postedAt": "2026-12-02",
+      "isRecognized": true,
+      "score": 59.42
+    },
+    {
+      "url": "https://github.com/frontendbr/vagas/issues/8577",
+      "company": "DataBite",
+      "handle": "@databite",
+      "title": "Angular Front-End Developer Pleno",
+      "seniority": "Pleno",
+      "stacks": [
+        "Angular",
+        "TypeScript",
+        "RxJS / AWS"
+      ],
+      "category": "Front-End & Interfaces",
+      "source": "GitHub BR",
+      "postedAt": "2026-11-28",
+      "isRecognized": false,
+      "score": 30.42
+    },
+    {
+      "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5NjcyNTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "company": "Stefanini Group",
+      "handle": "@stefanini-group",
+      "title": "Desenvolvedor Front-end React Native Sênior",
+      "seniority": "Sênior",
+      "stacks": [
+        "React Native",
+        "TypeScript",
+        "CI/CD"
+      ],
+      "category": "Mobile & Apps",
+      "source": "Gupy",
+      "postedAt": "2026-12-02",
+      "isRecognized": false,
+      "score": 22.42
+    },
+    {
+      "url": "https://vtal.gupy.io/job/eyJqb2JJZCI6MTI5MTI0NTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "company": "V.tal",
+      "handle": "@v-tal",
+      "title": "Engenheiro de Software - Sênior (Base de Dados)",
+      "seniority": "Sênior",
+      "stacks": [
+        "Python",
+        "SQL / Airflow",
+        "Dados / IA"
+      ],
+      "category": "Dados, Cloud & IA",
+      "source": "Gupy",
+      "postedAt": "2026-12-02",
+      "isRecognized": true,
+      "score": 47.42
+    },
+    {
+      "url": "https://jobs.lever.co/ciandt/ca8b6a72-eb6d-4208-96ab-9ab92d61ff45?utm_source=remotar",
+      "company": "CI&T",
+      "handle": "@ci-e-t",
+      "title": "AI Solutions Architect, Brazil",
+      "seniority": "Especialista",
+      "stacks": [
+        "LLM / GenAI",
+        "Python",
+        "Azure / Databricks"
+      ],
+      "category": "Dados, Cloud & IA",
+      "source": "Lever",
+      "postedAt": "2026-11-28",
+      "isRecognized": true,
+      "score": 43.42
+    },
+    {
+      "url": "https://job-boards.greenhouse.io/ifoodcarreiras/jobs/8725888002",
+      "company": "iFood",
+      "handle": "@ifood",
+      "title": "IT Risk Cybersecurity Specialist",
+      "seniority": "Pleno / Sênior",
+      "stacks": [
+        "Cybersecurity",
+        "ISO 27001",
+        "AWS / LLM"
+      ],
+      "category": "Segurança & Cloud",
+      "source": "Greenhouse",
+      "postedAt": "2026-12-02",
+      "isRecognized": true,
+      "score": 47.42
+    },
+    {
+      "url": "https://softexpert.gupy.io/job/eyJqb2JJZCI6MTI5NjY5OTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "company": "SoftExpert",
+      "handle": "@softexpert",
+      "title": "Engenheiro(a) de Software Júnior (Python/Node.js/IA)",
+      "seniority": "Júnior",
+      "stacks": [
+        "Python",
+        "Node.js",
+        "OpenAI / AWS"
+      ],
+      "category": "Full Stack & Produto",
+      "source": "Gupy",
+      "postedAt": "2026-12-01",
+      "isRecognized": false,
+      "score": 33.42
+    }
+  ],
+  "slidesPairs": [
+    {
+      "eyebrow": "// trilha_01 · vagas verificadas",
+      "heading": "Back-End & Engenharia",
+      "jobs": [
+        {
+          "url": "https://caju.gupy.io/job/eyJqb2JJZCI6MTI5NzM4MzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+          "company": "Caju",
+          "handle": "@caju",
+          "title": "Pessoa Desenvolvedora Back-End Sênior",
+          "seniority": "Sênior",
+          "stacks": [
+            "Kotlin / Java",
+            "Kafka",
+            "AWS / K8s"
+          ],
+          "category": "Back-End & Engenharia",
+          "source": "Gupy",
+          "postedAt": "2026-12-02",
+          "isRecognized": true,
+          "score": 47.42
+        },
+        {
+          "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTI5NzQwOTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+          "company": "FCamara",
+          "handle": "@fcamara",
+          "title": "Desenvolvedor(a) Backend .NET - Pleno",
+          "seniority": "Pleno",
+          "stacks": [
+            "C# / .NET",
+            "AWS / Azure",
+            "Kafka / Docker"
+          ],
+          "category": "Back-End & Engenharia",
+          "source": "Gupy",
+          "postedAt": "2026-12-02",
+          "isRecognized": true,
+          "score": 59.42
+        }
+      ]
+    },
+    {
+      "eyebrow": "// trilha_02 · vagas verificadas",
+      "heading": "Front-End · Mobile",
+      "jobs": [
+        {
+          "url": "https://github.com/frontendbr/vagas/issues/8577",
+          "company": "DataBite",
+          "handle": "@databite",
+          "title": "Angular Front-End Developer Pleno",
+          "seniority": "Pleno",
+          "stacks": [
+            "Angular",
+            "TypeScript",
+            "RxJS / AWS"
+          ],
+          "category": "Front-End & Interfaces",
+          "source": "GitHub BR",
+          "postedAt": "2026-11-28",
+          "isRecognized": false,
+          "score": 30.42
+        },
+        {
+          "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5NjcyNTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+          "company": "Stefanini Group",
+          "handle": "@stefanini-group",
+          "title": "Desenvolvedor Front-end React Native Sênior",
+          "seniority": "Sênior",
+          "stacks": [
+            "React Native",
+            "TypeScript",
+            "CI/CD"
+          ],
+          "category": "Mobile & Apps",
+          "source": "Gupy",
+          "postedAt": "2026-12-02",
+          "isRecognized": false,
+          "score": 22.42
+        }
+      ]
+    },
+    {
+      "eyebrow": "// trilha_03 · vagas verificadas",
+      "heading": "Dados & Inteligência Artificial",
+      "jobs": [
+        {
+          "url": "https://vtal.gupy.io/job/eyJqb2JJZCI6MTI5MTI0NTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+          "company": "V.tal",
+          "handle": "@v-tal",
+          "title": "Engenheiro de Software - Sênior (Base de Dados)",
+          "seniority": "Sênior",
+          "stacks": [
+            "Python",
+            "SQL / Airflow",
+            "Dados / IA"
+          ],
+          "category": "Dados, Cloud & IA",
+          "source": "Gupy",
+          "postedAt": "2026-12-02",
+          "isRecognized": true,
+          "score": 47.42
+        },
+        {
+          "url": "https://jobs.lever.co/ciandt/ca8b6a72-eb6d-4208-96ab-9ab92d61ff45?utm_source=remotar",
+          "company": "CI&T",
+          "handle": "@ci-e-t",
+          "title": "AI Solutions Architect, Brazil",
+          "seniority": "Especialista",
+          "stacks": [
+            "LLM / GenAI",
+            "Python",
+            "Azure / Databricks"
+          ],
+          "category": "Dados, Cloud & IA",
+          "source": "Lever",
+          "postedAt": "2026-11-28",
+          "isRecognized": true,
+          "score": 43.42
+        }
+      ]
+    },
+    {
+      "eyebrow": "// trilha_04 · vagas verificadas",
+      "heading": "Segurança · Engenharia Júnior",
+      "jobs": [
+        {
+          "url": "https://job-boards.greenhouse.io/ifoodcarreiras/jobs/8725888002",
+          "company": "iFood",
+          "handle": "@ifood",
+          "title": "IT Risk Cybersecurity Specialist",
+          "seniority": "Pleno / Sênior",
+          "stacks": [
+            "Cybersecurity",
+            "ISO 27001",
+            "AWS / LLM"
+          ],
+          "category": "Segurança & Cloud",
+          "source": "Greenhouse",
+          "postedAt": "2026-12-02",
+          "isRecognized": true,
+          "score": 47.42
+        },
+        {
+          "url": "https://softexpert.gupy.io/job/eyJqb2JJZCI6MTI5NjY5OTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+          "company": "SoftExpert",
+          "handle": "@softexpert",
+          "title": "Engenheiro(a) de Software Júnior (Python/Node.js/IA)",
+          "seniority": "Júnior",
+          "stacks": [
+            "Python",
+            "Node.js",
+            "OpenAI / AWS"
+          ],
+          "category": "Full Stack & Produto",
+          "source": "Gupy",
+          "postedAt": "2026-12-01",
+          "isRecognized": false,
+          "score": 33.42
+        }
+      ]
+    }
+  ],
+  "caption": "iFood, Caju, CI&T, FCamara e mais 4 empresas estão com vagas 100% remotas abertas hoje para trabalhar de qualquer estado do Brasil.\n\nConferimos cada link antes de fechar a lista. Tem desde vaga Júnior com Python, Node.js e IA até Sênior e Especialista em Back-End, Mobile, Dados e Segurança, sem pegadinha de híbrido disfarçado.\n\nDestaques de hoje (03.dez):\n- Caju: Pessoa Desenvolvedora Back-End Sênior (Kotlin, Kafka, AWS)\n- FCamara: Desenvolvedor(a) Backend .NET Pleno (C#, Azure, Docker)\n- DataBite: Angular Front-End Developer Pleno (TypeScript, RxJS, AWS)\n- Stefanini Group: Desenvolvedor Front-end React Native Sênior (TypeScript, CI/CD)\n- V.tal: Engenheiro de Software Sênior em Base de Dados (Python, SQL, Airflow)\n- CI&T: AI Solutions Architect, Brazil (Especialista em LLM e Databricks)\n- iFood: IT Risk Cybersecurity Specialist (Pleno/Sênior, ISO 27001, AWS)\n- SoftExpert: Engenheiro(a) de Software Júnior (Python, Node.js, OpenAI)\n\nComo pegar os links diretos:\n1. Comente REMOTO aqui embaixo que eu te mando a lista clicável na DM (ou abra agora pelo link fixo na bio @devremoto.br).\n2. Está no celular? Salve este carrossel para abrir as candidaturas com calma no computador.\n\nQual stack e nível você quer na varredura de amanhã? Comenta aqui.\n\n#vagasremotas #trabalhoremoto #vagastech"
+}
