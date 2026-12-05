@@ -1,5 +1,324 @@
 [
   {
+    "date": "2026-12-05",
+    "generatedAt": "2026-12-05T14:04:00.000Z",
+    "dateLabel": "05.dez",
+    "count": 8,
+    "hook": {
+      "angle": "multi-stack",
+      "headline": "Radar Dev de hoje: 8 vagas 100% home office abertas agora.",
+      "lead": "De Java, Node.js e .NET a React, Dados e AppSec: oportunidades reais no Brasil sem exigência presencial."
+    },
+    "uniqueStacks": [
+      "Java / Kotlin",
+      "Node.js / TS",
+      "React / Next.js",
+      "Python / .NET"
+    ],
+    "senioritySummary": "Pleno → Especialista",
+    "jobs": [
+      {
+        "url": "https://grupoboticario.gupy.io/job/eyJqb2JJZCI6MTI4ODI5MDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+        "company": "Grupo Boticário",
+        "handle": "@grupo-boticario",
+        "title": "Pessoa Desenvolvedora Backend Java/Kotlin Especialista I",
+        "seniority": "Especialista",
+        "stacks": [
+          "Java / Kotlin",
+          "Spring Boot",
+          "Kafka / RabbitMQ"
+        ],
+        "category": "Back-End & Engenharia",
+        "source": "Gupy",
+        "postedAt": "2026-12-02",
+        "isRecognized": true,
+        "score": 45.42
+      },
+      {
+        "url": "https://vemsergrupoolx.gupy.io/job/eyJqb2JJZCI6MTI4ODY5NDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+        "company": "Grupo OLX",
+        "handle": "@grupo-olx",
+        "title": "Pessoa Desenvolvedora Back-End Sênior (CRM Sales)",
+        "seniority": "Sênior",
+        "stacks": [
+          "Node.js",
+          "TypeScript",
+          "APIs / Cloud"
+        ],
+        "category": "Back-End & Engenharia",
+        "source": "Gupy",
+        "postedAt": "2026-11-26",
+        "isRecognized": true,
+        "score": 39.42
+      },
+      {
+        "url": "https://job-boards.greenhouse.io/quintoandar/jobs/4023482009?gh_src=ntrhph109us&utm_source=remotar",
+        "company": "QuintoAndar",
+        "handle": "@quintoandar",
+        "title": "Senior Data Scientist",
+        "seniority": "Sênior",
+        "stacks": [
+          "Python",
+          "Machine Learning",
+          "SQL / Dados"
+        ],
+        "category": "Dados, Cloud & IA",
+        "source": "Greenhouse",
+        "postedAt": "2026-12-04",
+        "isRecognized": true,
+        "score": 47.42
+      },
+      {
+        "url": "https://softplan.gupy.io/job/eyJqb2JJZCI6MTI5NzIxMTgsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar",
+        "company": "Softplan + Starian",
+        "handle": "@softplan-starian",
+        "title": "Pessoa Administradora de Banco de Dados Pleno",
+        "seniority": "Pleno",
+        "stacks": [
+          "PostgreSQL / Oracle",
+          "SQL Server",
+          "HA / Tuning"
+        ],
+        "category": "Dados, Cloud & IA",
+        "source": "Gupy",
+        "postedAt": "2026-12-04",
+        "isRecognized": false,
+        "score": 34.42
+      },
+      {
+        "url": "https://lighthouseit.inhire.app/vagas/6262883d-b458-4199-9c0a-c4a6b5134fd7/desenvolvedor-front-end-react-sr",
+        "company": "Lighthouse",
+        "handle": "@lighthouse",
+        "title": "Desenvolvedor Front-End React Sênior",
+        "seniority": "Sênior",
+        "stacks": [
+          "React.js",
+          "Next.js",
+          "TypeScript"
+        ],
+        "category": "Front-End & Interfaces",
+        "source": "InHire",
+        "postedAt": "2026-11-30",
+        "isRecognized": false,
+        "score": 18.42
+      },
+      {
+        "url": "https://queropassagem.inhire.app/vagas/6afa4fba-82c1-49ca-9ff7-01f21b0a5f3d/desenvolvedor-full-stack-mobile-pleno-ionic-and-laravel",
+        "company": "Quero Passagem",
+        "handle": "@quero-passagem",
+        "title": "Desenvolvedor Full Stack Mobile Pleno",
+        "seniority": "Pleno",
+        "stacks": [
+          "Ionic / Angular",
+          "Laravel / PHP",
+          "MySQL"
+        ],
+        "category": "Mobile & Apps",
+        "source": "InHire",
+        "postedAt": "2026-12-04",
+        "isRecognized": false,
+        "score": 34.42
+      },
+      {
+        "url": "https://solutis.inhire.app/vagas/95a9d6b1-761d-4f53-866b-3dc4d0fefd65/analista-de-sustentacao-de-aplicacoes-netc-pleno-or-remoto",
+        "company": "Solutis",
+        "handle": "@solutis",
+        "title": "Analista de Sustentação de Aplicações .NET/C# Pleno",
+        "seniority": "Pleno",
+        "stacks": [
+          "C# / .NET",
+          "SQL",
+          "Docker / CI/CD"
+        ],
+        "category": "Java, .NET & Enterprise",
+        "source": "InHire",
+        "postedAt": "2026-12-01",
+        "isRecognized": true,
+        "score": 56.42
+      },
+      {
+        "url": "https://centralailos.gupy.io/job/eyJqb2JJZCI6MTI5Mjg5MjAsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar",
+        "company": "Central Ailos",
+        "handle": "@central-ailos",
+        "title": "Analista de Segurança da Informação II (AppSec)",
+        "seniority": "Pleno",
+        "stacks": [
+          "AppSec / OWASP",
+          "SAST / DAST",
+          "OAuth 2.0 / JWT"
+        ],
+        "category": "QA, Testes & DevOps",
+        "source": "Gupy",
+        "postedAt": "2026-12-02",
+        "isRecognized": false,
+        "score": 32.42
+      }
+    ],
+    "slidesPairs": [
+      {
+        "eyebrow": "// trilha_01 · vagas verificadas",
+        "heading": "Back-End · Java & Node.js",
+        "jobs": [
+          {
+            "url": "https://grupoboticario.gupy.io/job/eyJqb2JJZCI6MTI4ODI5MDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+            "company": "Grupo Boticário",
+            "handle": "@grupo-boticario",
+            "title": "Pessoa Desenvolvedora Backend Java/Kotlin Especialista I",
+            "seniority": "Especialista",
+            "stacks": [
+              "Java / Kotlin",
+              "Spring Boot",
+              "Kafka / RabbitMQ"
+            ],
+            "category": "Back-End & Engenharia",
+            "source": "Gupy",
+            "postedAt": "2026-12-02",
+            "isRecognized": true,
+            "score": 45.42
+          },
+          {
+            "url": "https://vemsergrupoolx.gupy.io/job/eyJqb2JJZCI6MTI4ODY5NDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+            "company": "Grupo OLX",
+            "handle": "@grupo-olx",
+            "title": "Pessoa Desenvolvedora Back-End Sênior (CRM Sales)",
+            "seniority": "Sênior",
+            "stacks": [
+              "Node.js",
+              "TypeScript",
+              "APIs / Cloud"
+            ],
+            "category": "Back-End & Engenharia",
+            "source": "Gupy",
+            "postedAt": "2026-11-26",
+            "isRecognized": true,
+            "score": 39.42
+          }
+        ]
+      },
+      {
+        "eyebrow": "// trilha_02 · vagas verificadas",
+        "heading": "Dados, IA & Bancos",
+        "jobs": [
+          {
+            "url": "https://job-boards.greenhouse.io/quintoandar/jobs/4023482009?gh_src=ntrhph109us&utm_source=remotar",
+            "company": "QuintoAndar",
+            "handle": "@quintoandar",
+            "title": "Senior Data Scientist",
+            "seniority": "Sênior",
+            "stacks": [
+              "Python",
+              "Machine Learning",
+              "SQL / Dados"
+            ],
+            "category": "Dados, Cloud & IA",
+            "source": "Greenhouse",
+            "postedAt": "2026-12-04",
+            "isRecognized": true,
+            "score": 47.42
+          },
+          {
+            "url": "https://softplan.gupy.io/job/eyJqb2JJZCI6MTI5NzIxMTgsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar",
+            "company": "Softplan + Starian",
+            "handle": "@softplan-starian",
+            "title": "Pessoa Administradora de Banco de Dados Pleno",
+            "seniority": "Pleno",
+            "stacks": [
+              "PostgreSQL / Oracle",
+              "SQL Server",
+              "HA / Tuning"
+            ],
+            "category": "Dados, Cloud & IA",
+            "source": "Gupy",
+            "postedAt": "2026-12-04",
+            "isRecognized": false,
+            "score": 34.42
+          }
+        ]
+      },
+      {
+        "eyebrow": "// trilha_03 · vagas verificadas",
+        "heading": "Front-End & Mobile",
+        "jobs": [
+          {
+            "url": "https://lighthouseit.inhire.app/vagas/6262883d-b458-4199-9c0a-c4a6b5134fd7/desenvolvedor-front-end-react-sr",
+            "company": "Lighthouse",
+            "handle": "@lighthouse",
+            "title": "Desenvolvedor Front-End React Sênior",
+            "seniority": "Sênior",
+            "stacks": [
+              "React.js",
+              "Next.js",
+              "TypeScript"
+            ],
+            "category": "Front-End & Interfaces",
+            "source": "InHire",
+            "postedAt": "2026-11-30",
+            "isRecognized": false,
+            "score": 18.42
+          },
+          {
+            "url": "https://queropassagem.inhire.app/vagas/6afa4fba-82c1-49ca-9ff7-01f21b0a5f3d/desenvolvedor-full-stack-mobile-pleno-ionic-and-laravel",
+            "company": "Quero Passagem",
+            "handle": "@quero-passagem",
+            "title": "Desenvolvedor Full Stack Mobile Pleno",
+            "seniority": "Pleno",
+            "stacks": [
+              "Ionic / Angular",
+              "Laravel / PHP",
+              "MySQL"
+            ],
+            "category": "Mobile & Apps",
+            "source": "InHire",
+            "postedAt": "2026-12-04",
+            "isRecognized": false,
+            "score": 34.42
+          }
+        ]
+      },
+      {
+        "eyebrow": "// trilha_04 · vagas verificadas",
+        "heading": ".NET Enterprise & AppSec",
+        "jobs": [
+          {
+            "url": "https://solutis.inhire.app/vagas/95a9d6b1-761d-4f53-866b-3dc4d0fefd65/analista-de-sustentacao-de-aplicacoes-netc-pleno-or-remoto",
+            "company": "Solutis",
+            "handle": "@solutis",
+            "title": "Analista de Sustentação de Aplicações .NET/C# Pleno",
+            "seniority": "Pleno",
+            "stacks": [
+              "C# / .NET",
+              "SQL",
+              "Docker / CI/CD"
+            ],
+            "category": "Java, .NET & Enterprise",
+            "source": "InHire",
+            "postedAt": "2026-12-01",
+            "isRecognized": true,
+            "score": 56.42
+          },
+          {
+            "url": "https://centralailos.gupy.io/job/eyJqb2JJZCI6MTI5Mjg5MjAsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar",
+            "company": "Central Ailos",
+            "handle": "@central-ailos",
+            "title": "Analista de Segurança da Informação II (AppSec)",
+            "seniority": "Pleno",
+            "stacks": [
+              "AppSec / OWASP",
+              "SAST / DAST",
+              "OAuth 2.0 / JWT"
+            ],
+            "category": "QA, Testes & DevOps",
+            "source": "Gupy",
+            "postedAt": "2026-12-02",
+            "isRecognized": false,
+            "score": 32.42
+          }
+        ]
+      }
+    ],
+    "caption": "Grupo Boticário, Grupo OLX, QuintoAndar, Solutis e mais 4 empresas com vagas 100% remotas abertas hoje no Brasil.\n\nAbrimos cada link na fonte oficial antes de publicar. Vagas encerradas ou com exigência de dias presenciais ficaram de fora da edição. Todas aceitam trabalho de casa em qualquer estado.\n\nDestaques de hoje (05.dez):\n- Grupo Boticário: Backend Java/Kotlin Especialista I (Spring Boot, Kafka, RabbitMQ)\n- Grupo OLX: Back-End Sênior CRM Sales (Node.js, TypeScript, Cloud)\n- QuintoAndar: Senior Data Scientist (Python, Machine Learning, SQL)\n- Softplan + Starian: DBA Pleno (PostgreSQL, Oracle, SQL Server)\n- Lighthouse: Front-End React Sênior (React.js, Next.js, TypeScript)\n- Quero Passagem: Full Stack Mobile Pleno (Ionic, Angular, Laravel, PHP)\n- Solutis: Sustentação de Aplicações .NET/C# Pleno (C#, SQL, Docker, CI/CD)\n- Central Ailos: Segurança da Informação II / AppSec (OWASP, SAST, OAuth 2.0)\n\nComo pegar os links diretos:\n1. Comente REMOTO aqui embaixo que eu te envio a lista clicável na DM (ou acesse pelo link fixo na bio @devremoto.br).\n2. Vendo pelo celular? Salve este carrossel para aplicar com calma no computador.\n\nQual stack ou nível você quer ver no radar de amanhã? Deixa nos comentários.\n\n#vagasremotas #trabalhoremoto #vagastech #desenvolvedor #homeofficebrasil"
+  },
+  {
     "date": "2026-12-04",
     "generatedAt": "2026-12-04T14:04:00.000Z",
     "dateLabel": "04.dez",
