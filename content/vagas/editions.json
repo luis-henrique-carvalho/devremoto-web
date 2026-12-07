@@ -1,5 +1,324 @@
 [
   {
+    "date": "2026-12-07",
+    "generatedAt": "2026-12-07T14:04:00.000Z",
+    "dateLabel": "07.dez",
+    "count": 8,
+    "hook": {
+      "angle": "jr-pleno-spotlight",
+      "headline": "O remoto não acabou: 8 vagas abertas hoje (de Júnior a Especialista).",
+      "lead": "Aplicar cedo faz diferença na triagem. Conferimos fonte por fonte para garantir zero híbrido disfarçado."
+    },
+    "uniqueStacks": [
+      "Java / Kotlin",
+      "Node.js / TS",
+      "C# / .NET",
+      "React / Python"
+    ],
+    "senioritySummary": "Júnior → Especialista",
+    "jobs": [
+      {
+        "url": "https://grupoboticario.gupy.io/job/eyJqb2JJZCI6MTI4ODI5MDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+        "company": "Grupo Boticário",
+        "handle": "@grupo-boticario",
+        "title": "Pessoa Desenvolvedora Backend Java/Kotlin Especialista I",
+        "seniority": "Especialista",
+        "stacks": [
+          "Java / Kotlin",
+          "Spring Boot",
+          "Kafka / RabbitMQ"
+        ],
+        "category": "Back-End & Engenharia",
+        "source": "Gupy",
+        "postedAt": "2026-12-02",
+        "isRecognized": true,
+        "score": 43.42
+      },
+      {
+        "url": "https://vemsergrupoolx.gupy.io/job/eyJqb2JJZCI6MTI4ODY5NDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+        "company": "Grupo OLX",
+        "handle": "@grupo-olx",
+        "title": "Pessoa Desenvolvedora Back-End Sênior (CRM Sales)",
+        "seniority": "Sênior",
+        "stacks": [
+          "Node.js",
+          "TypeScript",
+          "APIs / Cloud"
+        ],
+        "category": "Back-End & Engenharia",
+        "source": "Gupy",
+        "postedAt": "2026-11-26",
+        "isRecognized": true,
+        "score": 37.42
+      },
+      {
+        "url": "https://jobs.lever.co/ciandt/69ba4d9b-b9c3-4411-b3f9-ef46e27d956e?utm_source=remotar",
+        "company": "CI&T",
+        "handle": "@ci-e-t",
+        "title": "Mid Level .NET Developer, Brazil",
+        "seniority": "Pleno",
+        "stacks": [
+          "C# / .NET",
+          "REST / SOAP",
+          "SQL Server"
+        ],
+        "category": "Java, .NET & Enterprise",
+        "source": "Lever",
+        "postedAt": "2026-12-06",
+        "isRecognized": true,
+        "score": 59.42
+      },
+      {
+        "url": "https://lighthouseit.inhire.app/vagas/6262883d-b458-4199-9c0a-c4a6b5134fd7/desenvolvedor-front-end-react-sr",
+        "company": "Lighthouse",
+        "handle": "@lighthouse",
+        "title": "Desenvolvedor Front-End React Sênior",
+        "seniority": "Sênior",
+        "stacks": [
+          "React.js",
+          "Next.js",
+          "TypeScript"
+        ],
+        "category": "Front-End & Interfaces",
+        "source": "InHire",
+        "postedAt": "2026-11-30",
+        "isRecognized": false,
+        "score": 16.42
+      },
+      {
+        "url": "https://job-boards.greenhouse.io/quintoandar/jobs/4023482009?gh_src=ntrhph109us&utm_source=remotar",
+        "company": "QuintoAndar",
+        "handle": "@quintoandar",
+        "title": "Senior Data Scientist",
+        "seniority": "Sênior",
+        "stacks": [
+          "Python",
+          "Machine Learning",
+          "LLMs / GenAI"
+        ],
+        "category": "Dados, Cloud & IA",
+        "source": "Greenhouse",
+        "postedAt": "2026-12-04",
+        "isRecognized": true,
+        "score": 45.42
+      },
+      {
+        "url": "https://amcom.inhire.app/vagas/ccb95a84-feb5-460b-91ae-7ef4e625d541/pessoa-analista-de-dados-junior",
+        "company": "AMcom",
+        "handle": "@amcom",
+        "title": "Analista de Dados Júnior",
+        "seniority": "Júnior",
+        "stacks": [
+          "Python / ETL",
+          "SQL / PL/SQL",
+          "Azure / Databricks"
+        ],
+        "category": "Dados, Cloud & IA",
+        "source": "InHire",
+        "postedAt": "2026-12-07",
+        "isRecognized": false,
+        "score": 35.42
+      },
+      {
+        "url": "https://lwsa.inhire.app/vindi/vagas/dd676595-204c-4414-801f-25c1248c56f1/vindi-or-desenvolvedor-pos-android-pleno-or-remoto",
+        "company": "LWSA",
+        "handle": "@lwsa",
+        "title": "Desenvolvedor POS Android Pleno (Vindi)",
+        "seniority": "Pleno",
+        "stacks": [
+          "Android Nativo",
+          "Kotlin",
+          "SDKs / POS"
+        ],
+        "category": "Mobile & Apps",
+        "source": "InHire",
+        "postedAt": "2026-12-07",
+        "isRecognized": true,
+        "score": 35.42
+      },
+      {
+        "url": "https://centralailos.gupy.io/job/eyJqb2JJZCI6MTI5Mjg5MjAsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar",
+        "company": "Central Ailos",
+        "handle": "@central-ailos",
+        "title": "Analista de Segurança da Informação II (AppSec)",
+        "seniority": "Pleno",
+        "stacks": [
+          "AppSec / OWASP",
+          "SAST / DAST",
+          "OAuth 2.0 / JWT"
+        ],
+        "category": "QA, Testes & DevOps",
+        "source": "Gupy",
+        "postedAt": "2026-12-02",
+        "isRecognized": false,
+        "score": 30.42
+      }
+    ],
+    "slidesPairs": [
+      {
+        "eyebrow": "// trilha_01 · vagas verificadas",
+        "heading": "Back-End · Java & Node.js",
+        "jobs": [
+          {
+            "url": "https://grupoboticario.gupy.io/job/eyJqb2JJZCI6MTI4ODI5MDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+            "company": "Grupo Boticário",
+            "handle": "@grupo-boticario",
+            "title": "Pessoa Desenvolvedora Backend Java/Kotlin Especialista I",
+            "seniority": "Especialista",
+            "stacks": [
+              "Java / Kotlin",
+              "Spring Boot",
+              "Kafka / RabbitMQ"
+            ],
+            "category": "Back-End & Engenharia",
+            "source": "Gupy",
+            "postedAt": "2026-12-02",
+            "isRecognized": true,
+            "score": 43.42
+          },
+          {
+            "url": "https://vemsergrupoolx.gupy.io/job/eyJqb2JJZCI6MTI4ODY5NDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+            "company": "Grupo OLX",
+            "handle": "@grupo-olx",
+            "title": "Pessoa Desenvolvedora Back-End Sênior (CRM Sales)",
+            "seniority": "Sênior",
+            "stacks": [
+              "Node.js",
+              "TypeScript",
+              "APIs / Cloud"
+            ],
+            "category": "Back-End & Engenharia",
+            "source": "Gupy",
+            "postedAt": "2026-11-26",
+            "isRecognized": true,
+            "score": 37.42
+          }
+        ]
+      },
+      {
+        "eyebrow": "// trilha_02 · vagas verificadas",
+        "heading": ".NET & Front-End React",
+        "jobs": [
+          {
+            "url": "https://jobs.lever.co/ciandt/69ba4d9b-b9c3-4411-b3f9-ef46e27d956e?utm_source=remotar",
+            "company": "CI&T",
+            "handle": "@ci-e-t",
+            "title": "Mid Level .NET Developer, Brazil",
+            "seniority": "Pleno",
+            "stacks": [
+              "C# / .NET",
+              "REST / SOAP",
+              "SQL Server"
+            ],
+            "category": "Java, .NET & Enterprise",
+            "source": "Lever",
+            "postedAt": "2026-12-06",
+            "isRecognized": true,
+            "score": 59.42
+          },
+          {
+            "url": "https://lighthouseit.inhire.app/vagas/6262883d-b458-4199-9c0a-c4a6b5134fd7/desenvolvedor-front-end-react-sr",
+            "company": "Lighthouse",
+            "handle": "@lighthouse",
+            "title": "Desenvolvedor Front-End React Sênior",
+            "seniority": "Sênior",
+            "stacks": [
+              "React.js",
+              "Next.js",
+              "TypeScript"
+            ],
+            "category": "Front-End & Interfaces",
+            "source": "InHire",
+            "postedAt": "2026-11-30",
+            "isRecognized": false,
+            "score": 16.42
+          }
+        ]
+      },
+      {
+        "eyebrow": "// trilha_03 · vagas verificadas",
+        "heading": "Dados, IA & Analytics",
+        "jobs": [
+          {
+            "url": "https://job-boards.greenhouse.io/quintoandar/jobs/4023482009?gh_src=ntrhph109us&utm_source=remotar",
+            "company": "QuintoAndar",
+            "handle": "@quintoandar",
+            "title": "Senior Data Scientist",
+            "seniority": "Sênior",
+            "stacks": [
+              "Python",
+              "Machine Learning",
+              "LLMs / GenAI"
+            ],
+            "category": "Dados, Cloud & IA",
+            "source": "Greenhouse",
+            "postedAt": "2026-12-04",
+            "isRecognized": true,
+            "score": 45.42
+          },
+          {
+            "url": "https://amcom.inhire.app/vagas/ccb95a84-feb5-460b-91ae-7ef4e625d541/pessoa-analista-de-dados-junior",
+            "company": "AMcom",
+            "handle": "@amcom",
+            "title": "Analista de Dados Júnior",
+            "seniority": "Júnior",
+            "stacks": [
+              "Python / ETL",
+              "SQL / PL/SQL",
+              "Azure / Databricks"
+            ],
+            "category": "Dados, Cloud & IA",
+            "source": "InHire",
+            "postedAt": "2026-12-07",
+            "isRecognized": false,
+            "score": 35.42
+          }
+        ]
+      },
+      {
+        "eyebrow": "// trilha_04 · vagas verificadas",
+        "heading": "Mobile Android & AppSec",
+        "jobs": [
+          {
+            "url": "https://lwsa.inhire.app/vindi/vagas/dd676595-204c-4414-801f-25c1248c56f1/vindi-or-desenvolvedor-pos-android-pleno-or-remoto",
+            "company": "LWSA",
+            "handle": "@lwsa",
+            "title": "Desenvolvedor POS Android Pleno (Vindi)",
+            "seniority": "Pleno",
+            "stacks": [
+              "Android Nativo",
+              "Kotlin",
+              "SDKs / POS"
+            ],
+            "category": "Mobile & Apps",
+            "source": "InHire",
+            "postedAt": "2026-12-07",
+            "isRecognized": true,
+            "score": 35.42
+          },
+          {
+            "url": "https://centralailos.gupy.io/job/eyJqb2JJZCI6MTI5Mjg5MjAsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar",
+            "company": "Central Ailos",
+            "handle": "@central-ailos",
+            "title": "Analista de Segurança da Informação II (AppSec)",
+            "seniority": "Pleno",
+            "stacks": [
+              "AppSec / OWASP",
+              "SAST / DAST",
+              "OAuth 2.0 / JWT"
+            ],
+            "category": "QA, Testes & DevOps",
+            "source": "Gupy",
+            "postedAt": "2026-12-02",
+            "isRecognized": false,
+            "score": 30.42
+          }
+        ]
+      }
+    ],
+    "caption": "Grupo Boticário, OLX, CI&T, QuintoAndar e mais 4 empresas com vagas 100% remotas hoje no Brasil.\n\nAbrimos cada link na fonte oficial antes de fechar esta edição. Vagas encerradas ou com dias presenciais ficaram fora da lista, e hoje tem oportunidade de Júnior a Especialista.\n\nDestaques de hoje (07.dez):\n- Grupo Boticário: Back-End Java/Kotlin Especialista I (Spring Boot, Kafka)\n- Grupo OLX: Back-End Sênior CRM Sales (Node.js, TypeScript, Cloud)\n- CI&T: Mid Level .NET Developer (C#, REST/SOAP, SQL Server)\n- Lighthouse: Front-End React Sênior (React.js, Next.js, TypeScript)\n- QuintoAndar: Senior Data Scientist (Python, Machine Learning, GenAI)\n- AMcom: Analista de Dados Júnior (Python, SQL, Azure Data Factory)\n- LWSA / Vindi: Desenvolvedor POS Android Pleno (Android nativo, Kotlin)\n- Central Ailos: Segurança da Informação II / AppSec (OWASP, SAST, OAuth 2.0)\n\nComo acessar os links diretos:\n1. Comente REMOTO aqui embaixo que eu mando a lista clicável na DM (ou abra agora pelo link fixo na bio @devremoto.br).\n2. Vendo pelo celular? Salve o carrossel para aplicar com calma no PC.\n\nQual stack e nível você quer ver no radar de amanhã? Comenta aí.\n\n#vagasremotas #vagastech #homeofficebrasil"
+  },
+  {
     "date": "2026-12-05",
     "generatedAt": "2026-12-05T14:04:00.000Z",
     "dateLabel": "05.dez",
