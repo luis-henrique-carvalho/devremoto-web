@@ -1,7 +1,7 @@
 ---
 title: "Unslop UI: A Ferramenta Open-Source que Transforma o Dia a Dia Dev"
 description: "Audita espaçamento, contraste e hierarquia no Claude Code, Codex e Antigravity"
-date: "2026-12-07"
+date: "2026-12-08"
 category: "Inteligência Artificial"
 tags: ["DevTools","OpenSource","Produtividade","Tecnologia"]
 author: "Luis Carvalho"
