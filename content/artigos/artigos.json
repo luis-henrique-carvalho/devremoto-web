@@ -1,5 +1,23 @@
 [
   {
+    "slug": "wsm-macos-windows",
+    "title": "WSM: A Ferramenta Open-Source que Transforma o Dia a Dia Dev",
+    "description": "Abre arquivos .dmg e .app integrados na barra de tarefas do Windows",
+    "date": "2026-12-09",
+    "category": "DevTools & Ferramentas",
+    "tags": [
+      "DevTools",
+      "OpenSource",
+      "Produtividade",
+      "Tecnologia"
+    ],
+    "author": "Luis Carvalho",
+    "readTime": "4 min de leitura",
+    "githubRepo": "mxhm11cr/WSM",
+    "stars": "5.7k",
+    "content": "No ecossistema de tecnologia moderno, ferramentas de código aberto e soluções comunitárias têm substituído softwares comerciais caros com vantagens claras: transparência, velocidade e privacidade.\n\nO **WSM** é um excelente exemplo dessa transformação.\n\n---\n\n### Principais Recursos e Benefícios\n\n* **01**: 🪟 Janelas independentes direto na barra de tarefas\n* **02**: 🎮 Virtualização de GPU com suporte a Metal\n* **03**: 📋 Área de transferência e discos compartilhados\n* **04**: 📦 Abre instaladores .dmg, .pkg e .app pelo Explorer\n\n---\n\n### Como Começar\n\nPara explorar e testar o projeto no seu ambiente:\n\n```bash\n# Acesse o repositório oficial no GitHub\ngit clone https://github.com/mxhm11cr/WSM.git\ncd $(basename \"mxhm11cr/WSM\")\n```\n\n---\n\n### Veredito DevRemoto\n\nMais uma solução essencial mapeada pelo radar do DevRemoto para quem busca produtividade, autonomia e ferramentas profissionais gratuitas."
+  },
+  {
     "slug": "mattpocock-skills",
     "title": "Real Dev Skills: A Ferramenta Open-Source que Transforma o Dia a Dia Dev",
     "description": "Pacote gratuito com skills de plano, arquitetura, TDD e revisão",
