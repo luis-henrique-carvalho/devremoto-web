@@ -1,5 +1,23 @@
 [
   {
+    "slug": "gpu-unlock-rtx",
+    "title": "GPU Unlock: A Ferramenta Open-Source que Transforma o Dia a Dia Dev",
+    "description": "Remove o limite de FP16 e BF16 nas RTX 20, 30 e 40 no boot do Linux",
+    "date": "2026-12-08",
+    "category": "Inteligência Artificial",
+    "tags": [
+      "DevTools",
+      "OpenSource",
+      "Produtividade",
+      "Tecnologia"
+    ],
+    "author": "Luis Carvalho",
+    "readTime": "4 min de leitura",
+    "githubRepo": "Zagitta/gpu-unlock",
+    "stars": "22.2k",
+    "content": "No ecossistema de tecnologia moderno, ferramentas de código aberto e soluções comunitárias têm substituído softwares comerciais caros com vantagens claras: transparência, velocidade e privacidade.\n\nO **GPU Unlock** é um excelente exemplo dessa transformação.\n\n---\n\n### Principais Recursos e Benefícios\n\n* **01**: ⚡ Até 2x de throughput em tensor cores FP16, BF16 e TF32\n* **02**: 🖼️ +30% a 55% mais velocidade gerando imagens locais\n* **03**: 🧠 +25% a 55% mais rápido no prefill de LLMs no seu PC\n* **04**: 🛡️ Roda antes do driver oficial sem flash de VBIOS\n\n---\n\n### Como Começar\n\nPara explorar e testar o projeto no seu ambiente:\n\n```bash\n# Acesse o repositório oficial no GitHub\ngit clone https://github.com/Zagitta/gpu-unlock.git\ncd $(basename \"Zagitta/gpu-unlock\")\n```\n\n---\n\n### Veredito DevRemoto\n\nMais uma solução essencial mapeada pelo radar do DevRemoto para quem busca produtividade, autonomia e ferramentas profissionais gratuitas."
+  },
+  {
     "slug": "unslop-ui-skill",
     "title": "Unslop UI: A Ferramenta Open-Source que Transforma o Dia a Dia Dev",
     "description": "Audita espaçamento, contraste e hierarquia no Claude Code, Codex e Antigravity",
