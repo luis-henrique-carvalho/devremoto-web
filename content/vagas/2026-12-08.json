@@ -1,0 +1,319 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T14:03:00.000Z",
+  "dateLabel": "08.dez",
+  "count": 8,
+  "hook": {
+    "angle": "brand-anchor",
+    "headline": "Stone, Boticário e +6 techs contratando de casa hoje.",
+    "lead": "Checamos vaga por vaga na fonte oficial para barrar híbrido disfarçado e link encerrado. De Júnior a Especialista."
+  },
+  "uniqueStacks": [
+    "Java / Kotlin",
+    "Python / Dados",
+    "React / Node",
+    "AWS / Android"
+  ],
+  "senioritySummary": "Júnior → Especialista",
+  "jobs": [
+    {
+      "url": "https://job-boards.greenhouse.io/stone/jobs/8225362003",
+      "company": "Stone",
+      "handle": "@stone",
+      "title": "Data Scientist Pleno / Estratégia e Crédito",
+      "seniority": "Pleno",
+      "stacks": [
+        "Python",
+        "SQL",
+        "Databricks / BigQuery"
+      ],
+      "category": "Dados, Cloud & IA",
+      "source": "Greenhouse",
+      "postedAt": "2026-12-07",
+      "isRecognized": true,
+      "score": 59.42
+    },
+    {
+      "url": "https://jobs.lever.co/ciandt/cce4426a-51c3-43c2-a4eb-0e51500b375a?utm_source=remotar",
+      "company": "CI&T",
+      "handle": "@ci-e-t",
+      "title": "Senior Data Engineer (AWS), Brasil",
+      "seniority": "Sênior",
+      "stacks": [
+        "AWS / Terraform",
+        "Python / SQL",
+        "Airflow"
+      ],
+      "category": "Dados, Cloud & IA",
+      "source": "Lever",
+      "postedAt": "2026-12-05",
+      "isRecognized": true,
+      "score": 45.42
+    },
+    {
+      "url": "https://grupoboticario.gupy.io/job/eyJqb2JJZCI6MTI5Njk5OTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "company": "Grupo Boticário",
+      "handle": "@grupo-boticario",
+      "title": "Fullstack Java/Kotlin e React - Especialista I",
+      "seniority": "Especialista",
+      "stacks": [
+        "Java / Kotlin",
+        "React / TS",
+        "Kafka / AWS"
+      ],
+      "category": "Full Stack & Produto",
+      "source": "Gupy",
+      "postedAt": "2026-12-07",
+      "isRecognized": true,
+      "score": 47.42
+    },
+    {
+      "url": "https://sejaglobalweb.gupy.io/job/eyJqb2JJZCI6MTI4MjUyNDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "company": "Globalweb",
+      "handle": "@globalweb",
+      "title": "Analista Desenvolvedor Java Pleno",
+      "seniority": "Pleno",
+      "stacks": [
+        "Java / Spring",
+        "Docker / K8s",
+        "Azure / Oracle"
+      ],
+      "category": "Java, .NET & Enterprise",
+      "source": "Gupy",
+      "postedAt": "2026-12-03",
+      "isRecognized": false,
+      "score": 30.42
+    },
+    {
+      "url": "https://globalsystem.inhire.app/vagas/2c3635c4-141c-49e2-80ac-339fc6774e6e/desenvolvedor-fullstack-pleno",
+      "company": "Global System",
+      "handle": "@global-system",
+      "title": "Desenvolvedor Fullstack - Pleno",
+      "seniority": "Pleno",
+      "stacks": [
+        "Node.js / Java",
+        "React / Angular",
+        "Python"
+      ],
+      "category": "Full Stack & Produto",
+      "source": "InHire",
+      "postedAt": "2026-12-04",
+      "isRecognized": false,
+      "score": 31.42
+    },
+    {
+      "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5ODAzOTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "company": "Stefanini Group",
+      "handle": "@stefanini-group",
+      "title": "Desenvolvedor Pleno - Segurança e Grafos",
+      "seniority": "Pleno",
+      "stacks": [
+        "Python",
+        "Grafos / Neo4j",
+        "Segurança / LLM"
+      ],
+      "category": "QA, Testes & DevOps",
+      "source": "Gupy",
+      "postedAt": "2026-12-07",
+      "isRecognized": false,
+      "score": 34.42
+    },
+    {
+      "url": "https://lwsa.inhire.app/vindi/vagas/dd676595-204c-4414-801f-25c1248c56f1/vindi-or-desenvolvedor-pos-android-pleno-or-remoto",
+      "company": "LWSA",
+      "handle": "@lwsa",
+      "title": "Desenvolvedor POS Android Pleno (Vindi)",
+      "seniority": "Pleno",
+      "stacks": [
+        "Kotlin",
+        "Android Nativo",
+        "SDKs / POS"
+      ],
+      "category": "Mobile & Apps",
+      "source": "InHire",
+      "postedAt": "2026-12-07",
+      "isRecognized": true,
+      "score": 34.42
+    },
+    {
+      "url": "https://amcom.inhire.app/vagas/ccb95a84-feb5-460b-91ae-7ef4e625d541/pessoa-analista-de-dados-junior",
+      "company": "AMcom",
+      "handle": "@amcom",
+      "title": "Analista de Dados Júnior",
+      "seniority": "Júnior",
+      "stacks": [
+        "Python / ETL",
+        "SQL / PL/SQL",
+        "Azure / Databricks"
+      ],
+      "category": "Dados, Cloud & IA",
+      "source": "InHire",
+      "postedAt": "2026-12-07",
+      "isRecognized": false,
+      "score": 34.42
+    }
+  ],
+  "slidesPairs": [
+    {
+      "eyebrow": "// trilha_01 · vagas verificadas",
+      "heading": "Dados, Cloud & Engenharia AWS",
+      "jobs": [
+        {
+          "url": "https://job-boards.greenhouse.io/stone/jobs/8225362003",
+          "company": "Stone",
+          "handle": "@stone",
+          "title": "Data Scientist Pleno / Estratégia e Crédito",
+          "seniority": "Pleno",
+          "stacks": [
+            "Python",
+            "SQL",
+            "Databricks / BigQuery"
+          ],
+          "category": "Dados, Cloud & IA",
+          "source": "Greenhouse",
+          "postedAt": "2026-12-07",
+          "isRecognized": true,
+          "score": 59.42
+        },
+        {
+          "url": "https://jobs.lever.co/ciandt/cce4426a-51c3-43c2-a4eb-0e51500b375a?utm_source=remotar",
+          "company": "CI&T",
+          "handle": "@ci-e-t",
+          "title": "Senior Data Engineer (AWS), Brasil",
+          "seniority": "Sênior",
+          "stacks": [
+            "AWS / Terraform",
+            "Python / SQL",
+            "Airflow"
+          ],
+          "category": "Dados, Cloud & IA",
+          "source": "Lever",
+          "postedAt": "2026-12-05",
+          "isRecognized": true,
+          "score": 45.42
+        }
+      ]
+    },
+    {
+      "eyebrow": "// trilha_02 · vagas verificadas",
+      "heading": "Java, Kotlin & Full Stack",
+      "jobs": [
+        {
+          "url": "https://grupoboticario.gupy.io/job/eyJqb2JJZCI6MTI5Njk5OTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+          "company": "Grupo Boticário",
+          "handle": "@grupo-boticario",
+          "title": "Fullstack Java/Kotlin e React - Especialista I",
+          "seniority": "Especialista",
+          "stacks": [
+            "Java / Kotlin",
+            "React / TS",
+            "Kafka / AWS"
+          ],
+          "category": "Full Stack & Produto",
+          "source": "Gupy",
+          "postedAt": "2026-12-07",
+          "isRecognized": true,
+          "score": 47.42
+        },
+        {
+          "url": "https://sejaglobalweb.gupy.io/job/eyJqb2JJZCI6MTI4MjUyNDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+          "company": "Globalweb",
+          "handle": "@globalweb",
+          "title": "Analista Desenvolvedor Java Pleno",
+          "seniority": "Pleno",
+          "stacks": [
+            "Java / Spring",
+            "Docker / K8s",
+            "Azure / Oracle"
+          ],
+          "category": "Java, .NET & Enterprise",
+          "source": "Gupy",
+          "postedAt": "2026-12-03",
+          "isRecognized": false,
+          "score": 30.42
+        }
+      ]
+    },
+    {
+      "eyebrow": "// trilha_03 · vagas verificadas",
+      "heading": "Full Stack & Segurança / Grafos",
+      "jobs": [
+        {
+          "url": "https://globalsystem.inhire.app/vagas/2c3635c4-141c-49e2-80ac-339fc6774e6e/desenvolvedor-fullstack-pleno",
+          "company": "Global System",
+          "handle": "@global-system",
+          "title": "Desenvolvedor Fullstack - Pleno",
+          "seniority": "Pleno",
+          "stacks": [
+            "Node.js / Java",
+            "React / Angular",
+            "Python"
+          ],
+          "category": "Full Stack & Produto",
+          "source": "InHire",
+          "postedAt": "2026-12-04",
+          "isRecognized": false,
+          "score": 31.42
+        },
+        {
+          "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5ODAzOTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+          "company": "Stefanini Group",
+          "handle": "@stefanini-group",
+          "title": "Desenvolvedor Pleno - Segurança e Grafos",
+          "seniority": "Pleno",
+          "stacks": [
+            "Python",
+            "Grafos / Neo4j",
+            "Segurança / LLM"
+          ],
+          "category": "QA, Testes & DevOps",
+          "source": "Gupy",
+          "postedAt": "2026-12-07",
+          "isRecognized": false,
+          "score": 34.42
+        }
+      ]
+    },
+    {
+      "eyebrow": "// trilha_04 · vagas verificadas",
+      "heading": "Mobile Android & Dados Júnior",
+      "jobs": [
+        {
+          "url": "https://lwsa.inhire.app/vindi/vagas/dd676595-204c-4414-801f-25c1248c56f1/vindi-or-desenvolvedor-pos-android-pleno-or-remoto",
+          "company": "LWSA",
+          "handle": "@lwsa",
+          "title": "Desenvolvedor POS Android Pleno (Vindi)",
+          "seniority": "Pleno",
+          "stacks": [
+            "Kotlin",
+            "Android Nativo",
+            "SDKs / POS"
+          ],
+          "category": "Mobile & Apps",
+          "source": "InHire",
+          "postedAt": "2026-12-07",
+          "isRecognized": true,
+          "score": 34.42
+        },
+        {
+          "url": "https://amcom.inhire.app/vagas/ccb95a84-feb5-460b-91ae-7ef4e625d541/pessoa-analista-de-dados-junior",
+          "company": "AMcom",
+          "handle": "@amcom",
+          "title": "Analista de Dados Júnior",
+          "seniority": "Júnior",
+          "stacks": [
+            "Python / ETL",
+            "SQL / PL/SQL",
+            "Azure / Databricks"
+          ],
+          "category": "Dados, Cloud & IA",
+          "source": "InHire",
+          "postedAt": "2026-12-07",
+          "isRecognized": false,
+          "score": 34.42
+        }
+      ]
+    }
+  ],
+  "caption": "Stone, Grupo Boticário, CI&T e mais 5 empresas estão com vagas 100% remotas abertas no Brasil hoje.\n\nConferimos cada link direto na página oficial antes de fechar esta edição. Vagas já encerradas ou com dias presenciais ficaram fora da lista, e hoje tem oportunidades de Júnior a Especialista.\n\nDestaques de hoje (08.dez):\n- Stone: Data Scientist Pleno em Estratégia e Crédito (Python, SQL, Databricks)\n- CI&T: Senior Data Engineer AWS, Brasil (Terraform, Python, Airflow)\n- Grupo Boticário: Fullstack Java/Kotlin e React Especialista I (Kafka, AWS)\n- Globalweb: Analista Desenvolvedor Java Pleno (Spring, Docker, K8s)\n- Global System: Desenvolvedor Fullstack Pleno (Node.js, React, Angular)\n- Stefanini Group: Desenvolvedor Pleno em Segurança e Grafos (Python, Neo4j)\n- LWSA / Vindi: Desenvolvedor POS Android Pleno (Kotlin, Android nativo)\n- AMcom: Analista de Dados Júnior (Python, SQL, Azure)\n\nComo pegar os links diretos para aplicar:\n1. Comente REMOTO aqui embaixo para receber a lista clicável na DM (ou acesse pelo link fixo na bio @devremoto.br).\n2. Vendo pelo celular? Salve este carrossel na bandeirinha para se candidatar depois pelo computador.\n\nQual stack e senioridade ficou faltando hoje? Comente abaixo para priorizarmos amanhã.\n\n#vagasremotas #vagastech #homeofficebrasil"
+}
