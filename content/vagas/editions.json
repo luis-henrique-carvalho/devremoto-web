@@ -1,5 +1,324 @@
 [
   {
+    "date": "2026-12-09",
+    "generatedAt": "2026-12-09T14:06:00.000Z",
+    "dateLabel": "09.dez",
+    "count": 8,
+    "hook": {
+      "angle": "anti-hibrido",
+      "headline": "8 vagas 100% remotas no Brasil sem híbrido disfarçado.",
+      "lead": "Validamos os links oficiais hoje para filtrar vagas presenciais escondidas e anúncios fechados. Do Pleno ao Especialista."
+    },
+    "uniqueStacks": [
+      "Python / IA",
+      "Java / Kotlin",
+      "React / Node",
+      ".NET / AppSec"
+    ],
+    "senioritySummary": "Pleno → Especialista",
+    "jobs": [
+      {
+        "url": "https://job-boards.greenhouse.io/quintoandar/jobs/4023482009?gh_src=ntrhph109us&utm_source=remotar",
+        "company": "QuintoAndar",
+        "handle": "@quintoandar",
+        "title": "Senior Data Scientist",
+        "seniority": "Sênior",
+        "stacks": [
+          "Python",
+          "Machine Learning",
+          "LLMs / GenAI"
+        ],
+        "category": "Dados, Cloud & IA",
+        "source": "Greenhouse",
+        "postedAt": "2026-12-04",
+        "isRecognized": true,
+        "score": 43.42
+      },
+      {
+        "url": "https://grupoboticario.gupy.io/job/eyJqb2JJZCI6MTI4ODI5MDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+        "company": "Grupo Boticário",
+        "handle": "@grupo-boticario",
+        "title": "Backend Java/Kotlin Especialista I",
+        "seniority": "Especialista",
+        "stacks": [
+          "Java / Kotlin",
+          "Spring",
+          "Kafka / RabbitMQ"
+        ],
+        "category": "Back-End & Engenharia",
+        "source": "Gupy",
+        "postedAt": "2026-12-02",
+        "isRecognized": true,
+        "score": 41.42
+      },
+      {
+        "url": "https://vemsergrupoolx.gupy.io/job/eyJqb2JJZCI6MTI4ODY5NDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+        "company": "Grupo OLX",
+        "handle": "@grupo-olx",
+        "title": "Dev Back-End Sênior (CRM Sales)",
+        "seniority": "Sênior",
+        "stacks": [
+          "Node.js",
+          "TypeScript",
+          "AWS / APIs"
+        ],
+        "category": "Back-End & Engenharia",
+        "source": "Gupy",
+        "postedAt": "2026-11-26",
+        "isRecognized": true,
+        "score": 35.42
+      },
+      {
+        "url": "https://jobs.lever.co/ciandt/69ba4d9b-b9c3-4411-b3f9-ef46e27d956e?utm_source=remotar",
+        "company": "CI&T",
+        "handle": "@ci-e-t",
+        "title": "Mid Level .NET Developer, Brazil",
+        "seniority": "Pleno",
+        "stacks": [
+          "C# / .NET Core",
+          "SQL Server",
+          "REST / SOAP"
+        ],
+        "category": "Java, .NET & Enterprise",
+        "source": "Lever",
+        "postedAt": "2026-12-06",
+        "isRecognized": true,
+        "score": 57.42
+      },
+      {
+        "url": "https://lighthouseit.inhire.app/vagas/6262883d-b458-4199-9c0a-c4a6b5134fd7/desenvolvedor-front-end-react-sr",
+        "company": "Lighthouse",
+        "handle": "@lighthouse",
+        "title": "Desenvolvedor Front End React Sênior",
+        "seniority": "Sênior",
+        "stacks": [
+          "React.js",
+          "Next.js",
+          "TypeScript"
+        ],
+        "category": "Front-End & Interfaces",
+        "source": "InHire",
+        "postedAt": "2026-11-30",
+        "isRecognized": false,
+        "score": 14.42
+      },
+      {
+        "url": "https://starkmarketing.vagas.solides.com.br/vaga/960858?origem=remotar",
+        "company": "Stark",
+        "handle": "@stark",
+        "title": "Desenvolvedor(a) Full-stack Pleno",
+        "seniority": "Pleno",
+        "stacks": [
+          "TypeScript / Bun",
+          "NestJS / React",
+          "PostgreSQL / IA"
+        ],
+        "category": "Full Stack & Produto",
+        "source": "Sólides",
+        "postedAt": "2026-12-01",
+        "isRecognized": false,
+        "score": 27.42
+      },
+      {
+        "url": "https://centralailos.gupy.io/job/eyJqb2JJZCI6MTI5Mjg5MjAsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar",
+        "company": "Central Ailos",
+        "handle": "@central-ailos",
+        "title": "Analista de Segurança II (AppSec)",
+        "seniority": "Pleno",
+        "stacks": [
+          "AppSec / OWASP",
+          "SAST / DAST",
+          "CI/CD / OAuth2"
+        ],
+        "category": "QA, Testes & DevOps",
+        "source": "Gupy",
+        "postedAt": "2026-12-02",
+        "isRecognized": false,
+        "score": 28.42
+      },
+      {
+        "url": "https://queropassagem.inhire.app/vagas/6afa4fba-82c1-49ca-9ff7-01f21b0a5f3d/desenvolvedor-full-stack-mobile-pleno-ionic-and-laravel",
+        "company": "Quero Passagem",
+        "handle": "@quero-passagem",
+        "title": "Desenvolvedor Full Stack Mobile Pleno",
+        "seniority": "Pleno",
+        "stacks": [
+          "Ionic / Angular",
+          "Laravel / PHP",
+          "Capacitor / MySQL"
+        ],
+        "category": "Mobile & Apps",
+        "source": "InHire",
+        "postedAt": "2026-12-04",
+        "isRecognized": false,
+        "score": 30.42
+      }
+    ],
+    "slidesPairs": [
+      {
+        "eyebrow": "// trilha_01 · vagas verificadas",
+        "heading": "Dados / IA · Java & Kotlin",
+        "jobs": [
+          {
+            "url": "https://job-boards.greenhouse.io/quintoandar/jobs/4023482009?gh_src=ntrhph109us&utm_source=remotar",
+            "company": "QuintoAndar",
+            "handle": "@quintoandar",
+            "title": "Senior Data Scientist",
+            "seniority": "Sênior",
+            "stacks": [
+              "Python",
+              "Machine Learning",
+              "LLMs / GenAI"
+            ],
+            "category": "Dados, Cloud & IA",
+            "source": "Greenhouse",
+            "postedAt": "2026-12-04",
+            "isRecognized": true,
+            "score": 43.42
+          },
+          {
+            "url": "https://grupoboticario.gupy.io/job/eyJqb2JJZCI6MTI4ODI5MDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+            "company": "Grupo Boticário",
+            "handle": "@grupo-boticario",
+            "title": "Backend Java/Kotlin Especialista I",
+            "seniority": "Especialista",
+            "stacks": [
+              "Java / Kotlin",
+              "Spring",
+              "Kafka / RabbitMQ"
+            ],
+            "category": "Back-End & Engenharia",
+            "source": "Gupy",
+            "postedAt": "2026-12-02",
+            "isRecognized": true,
+            "score": 41.42
+          }
+        ]
+      },
+      {
+        "eyebrow": "// trilha_02 · vagas verificadas",
+        "heading": "Back-End · Node.js & .NET",
+        "jobs": [
+          {
+            "url": "https://vemsergrupoolx.gupy.io/job/eyJqb2JJZCI6MTI4ODY5NDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+            "company": "Grupo OLX",
+            "handle": "@grupo-olx",
+            "title": "Dev Back-End Sênior (CRM Sales)",
+            "seniority": "Sênior",
+            "stacks": [
+              "Node.js",
+              "TypeScript",
+              "AWS / APIs"
+            ],
+            "category": "Back-End & Engenharia",
+            "source": "Gupy",
+            "postedAt": "2026-11-26",
+            "isRecognized": true,
+            "score": 35.42
+          },
+          {
+            "url": "https://jobs.lever.co/ciandt/69ba4d9b-b9c3-4411-b3f9-ef46e27d956e?utm_source=remotar",
+            "company": "CI&T",
+            "handle": "@ci-e-t",
+            "title": "Mid Level .NET Developer, Brazil",
+            "seniority": "Pleno",
+            "stacks": [
+              "C# / .NET Core",
+              "SQL Server",
+              "REST / SOAP"
+            ],
+            "category": "Java, .NET & Enterprise",
+            "source": "Lever",
+            "postedAt": "2026-12-06",
+            "isRecognized": true,
+            "score": 57.42
+          }
+        ]
+      },
+      {
+        "eyebrow": "// trilha_03 · vagas verificadas",
+        "heading": "Front-End · Full Stack",
+        "jobs": [
+          {
+            "url": "https://lighthouseit.inhire.app/vagas/6262883d-b458-4199-9c0a-c4a6b5134fd7/desenvolvedor-front-end-react-sr",
+            "company": "Lighthouse",
+            "handle": "@lighthouse",
+            "title": "Desenvolvedor Front End React Sênior",
+            "seniority": "Sênior",
+            "stacks": [
+              "React.js",
+              "Next.js",
+              "TypeScript"
+            ],
+            "category": "Front-End & Interfaces",
+            "source": "InHire",
+            "postedAt": "2026-11-30",
+            "isRecognized": false,
+            "score": 14.42
+          },
+          {
+            "url": "https://starkmarketing.vagas.solides.com.br/vaga/960858?origem=remotar",
+            "company": "Stark",
+            "handle": "@stark",
+            "title": "Desenvolvedor(a) Full-stack Pleno",
+            "seniority": "Pleno",
+            "stacks": [
+              "TypeScript / Bun",
+              "NestJS / React",
+              "PostgreSQL / IA"
+            ],
+            "category": "Full Stack & Produto",
+            "source": "Sólides",
+            "postedAt": "2026-12-01",
+            "isRecognized": false,
+            "score": 27.42
+          }
+        ]
+      },
+      {
+        "eyebrow": "// trilha_04 · vagas verificadas",
+        "heading": "AppSec · Mobile & PHP",
+        "jobs": [
+          {
+            "url": "https://centralailos.gupy.io/job/eyJqb2JJZCI6MTI5Mjg5MjAsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar",
+            "company": "Central Ailos",
+            "handle": "@central-ailos",
+            "title": "Analista de Segurança II (AppSec)",
+            "seniority": "Pleno",
+            "stacks": [
+              "AppSec / OWASP",
+              "SAST / DAST",
+              "CI/CD / OAuth2"
+            ],
+            "category": "QA, Testes & DevOps",
+            "source": "Gupy",
+            "postedAt": "2026-12-02",
+            "isRecognized": false,
+            "score": 28.42
+          },
+          {
+            "url": "https://queropassagem.inhire.app/vagas/6afa4fba-82c1-49ca-9ff7-01f21b0a5f3d/desenvolvedor-full-stack-mobile-pleno-ionic-and-laravel",
+            "company": "Quero Passagem",
+            "handle": "@quero-passagem",
+            "title": "Desenvolvedor Full Stack Mobile Pleno",
+            "seniority": "Pleno",
+            "stacks": [
+              "Ionic / Angular",
+              "Laravel / PHP",
+              "Capacitor / MySQL"
+            ],
+            "category": "Mobile & Apps",
+            "source": "InHire",
+            "postedAt": "2026-12-04",
+            "isRecognized": false,
+            "score": 30.42
+          }
+        ]
+      }
+    ],
+    "caption": "QuintoAndar, Grupo Boticário, Grupo OLX e CI&T puxam a fila das 8 vagas 100% remotas que separamos hoje no Brasil.\n\nEu abri cada link oficial nesta manhã antes de fechar a lista. Deu trabalho, mas barrei vagas já encerradas e aqueles anúncios que dizem remoto no título e escondem dias presenciais no meio do texto.\n\nHoje temos opções de Pleno a Especialista:\n1. QuintoAndar: Senior Data Scientist (Python, Machine Learning, LLMs)\n2. Grupo Boticário: Backend Java/Kotlin Especialista I (Spring, Kafka)\n3. Grupo OLX: Dev Back-End Sênior CRM Sales (Node.js, TypeScript, AWS)\n4. CI&T: Mid Level .NET Developer (C#, SQL Server, REST/SOAP)\n5. Lighthouse: Desenvolvedor Front End React Sênior (Next.js, TypeScript)\n6. Stark: Desenvolvedor Full-stack Pleno (TypeScript, NestJS, React)\n7. Central Ailos: Analista de Segurança II AppSec (OWASP, SAST, CI/CD)\n8. Quero Passagem: Dev Full Stack Mobile Pleno (Ionic, Angular, Laravel)\n\nQuer os links diretos sem perder tempo caçando vaga por vaga? Comente REMOTO aqui embaixo que eu te mando tudo na DM, ou clique no link fixo da bio @devremoto.br. Se estiver no celular agora, salva na bandeirinha pra aplicar depois com calma no notebook.\n\nMe conta nos comentários: qual stack ou nível (Júnior, Pleno, Sênior) você quer que eu priorize na curadoria de amanhã?\n\n#vagasremotas #vagastech #homeofficebrasil"
+  },
+  {
     "date": "2026-12-08",
     "generatedAt": "2026-12-08T14:03:00.000Z",
     "dateLabel": "08.dez",
