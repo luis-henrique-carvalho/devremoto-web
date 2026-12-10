@@ -1,0 +1,319 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T14:03:00.000Z",
+  "dateLabel": "10.dez",
+  "count": 8,
+  "hook": {
+    "angle": "multi-stack",
+    "headline": "Radar Dev de hoje: 8 vagas 100% remotas abertas no Brasil.",
+    "lead": "Do Estágio em IA ao Sênior em Plataforma: checamos os links oficiais hoje para barrar vagas fechadas e híbrido disfarçado."
+  },
+  "uniqueStacks": [
+    "C# / .NET",
+    "Java / Spring",
+    "Python / IA",
+    "Angular / React"
+  ],
+  "senioritySummary": "Estágio → Sênior",
+  "jobs": [
+    {
+      "url": "https://job-boards.greenhouse.io/stone/jobs/8228560003",
+      "company": "Stone",
+      "handle": "@stone",
+      "title": "Senior Software Engineer .NET",
+      "seniority": "Sênior",
+      "stacks": [
+        "C# / .NET",
+        "Kafka / CQRS",
+        "AWS / Docker"
+      ],
+      "category": "Java, .NET & Enterprise",
+      "source": "Greenhouse",
+      "postedAt": "2026-12-09",
+      "isRecognized": true,
+      "score": 47.42
+    },
+    {
+      "url": "https://job-boards.greenhouse.io/ifoodcarreiras/jobs/8930101002",
+      "company": "iFood",
+      "handle": "@ifood",
+      "title": "Senior Software Engineer (CI/CD Platform)",
+      "seniority": "Sênior",
+      "stacks": [
+        "GitLab CI",
+        "Docker / K8s",
+        "Java / Go / Kotlin"
+      ],
+      "category": "QA, Testes & DevOps",
+      "source": "Greenhouse",
+      "postedAt": "2026-12-09",
+      "isRecognized": true,
+      "score": 47.42
+    },
+    {
+      "url": "https://job-boards.greenhouse.io/clara/jobs/5317618007",
+      "company": "Clara",
+      "handle": "@clara",
+      "title": "Senior Backend Engineer · ClarOps",
+      "seniority": "Sênior",
+      "stacks": [
+        "Java / Spring Boot",
+        "Kafka / AWS",
+        "Microsserviços"
+      ],
+      "category": "Back-End & Engenharia",
+      "source": "Greenhouse",
+      "postedAt": "2026-12-04",
+      "isRecognized": true,
+      "score": 42.42
+    },
+    {
+      "url": "https://cashme.inhire.app/vagas/8d7384ce-e248-453f-ac30-6c82d7a82a6d/desenvolvedor-full-stack-senior-100percent-remoto",
+      "company": "CashMe",
+      "handle": "@cashme",
+      "title": "Desenvolvedor Full Stack Sênior",
+      "seniority": "Sênior",
+      "stacks": [
+        "Java / Spring Boot",
+        "React / TypeScript",
+        "JUnit / Jest"
+      ],
+      "category": "Full Stack & Produto",
+      "source": "InHire",
+      "postedAt": "2026-12-10",
+      "isRecognized": false,
+      "score": 23.42
+    },
+    {
+      "url": "https://duxcompany.inhire.app/vagas/76333307-c75f-4ffa-b7bc-296d90efdc5a/cientista-de-dados-pleno-remoto",
+      "company": "DUX Company",
+      "handle": "@dux-company",
+      "title": "Cientista de Dados Pleno",
+      "seniority": "Pleno",
+      "stacks": [
+        "Python / ML",
+        "XGBoost / SQL",
+        "GCP / BigQuery"
+      ],
+      "category": "Dados, Cloud & IA",
+      "source": "InHire",
+      "postedAt": "2026-12-10",
+      "isRecognized": false,
+      "score": 35.42
+    },
+    {
+      "url": "https://riachuelo.inhire.app/vagas/466cf833-0c0b-4615-8d2f-2b60673be2c0/analista-de-sistemas-pleno-or-qa",
+      "company": "Riachuelo",
+      "handle": "@riachuelo",
+      "title": "Analista de Sistemas Pleno QA",
+      "seniority": "Pleno",
+      "stacks": [
+        "BDD / APIs REST",
+        "SQL / Kafka",
+        "Robot / Mobile"
+      ],
+      "category": "QA, Testes & DevOps",
+      "source": "InHire",
+      "postedAt": "2026-12-10",
+      "isRecognized": true,
+      "score": 35.42
+    },
+    {
+      "url": "https://mjv.inhire.app/vagas/00c692a6-fb9a-4493-a3d5-9470a36cbe99/dev-front-end-angular-jr",
+      "company": "MJV Technology & Innovation",
+      "handle": "@mjv",
+      "title": "Dev Front-end Angular Júnior",
+      "seniority": "Júnior",
+      "stacks": [
+        "Angular 14+",
+        "TypeScript",
+        "APIs REST"
+      ],
+      "category": "Front-End & Interfaces",
+      "source": "InHire",
+      "postedAt": "2026-12-09",
+      "isRecognized": false,
+      "score": 34.42
+    },
+    {
+      "url": "https://github.com/backend-br/vagas/issues/12508",
+      "company": "hsnlabs",
+      "handle": "@hsnlabs",
+      "title": "Estágio em Engenharia de IA · Python",
+      "seniority": "Estágio",
+      "stacks": [
+        "Python / FastAPI",
+        "MCP / LangChain",
+        "Docker / SQL"
+      ],
+      "category": "Dados, Cloud & IA",
+      "source": "GitHub BR",
+      "postedAt": "2026-12-09",
+      "isRecognized": false,
+      "score": 34.42
+    }
+  ],
+  "slidesPairs": [
+    {
+      "eyebrow": "// trilha_01 · vagas verificadas",
+      "heading": "Engenharia .NET · CI/CD",
+      "jobs": [
+        {
+          "url": "https://job-boards.greenhouse.io/stone/jobs/8228560003",
+          "company": "Stone",
+          "handle": "@stone",
+          "title": "Senior Software Engineer .NET",
+          "seniority": "Sênior",
+          "stacks": [
+            "C# / .NET",
+            "Kafka / CQRS",
+            "AWS / Docker"
+          ],
+          "category": "Java, .NET & Enterprise",
+          "source": "Greenhouse",
+          "postedAt": "2026-12-09",
+          "isRecognized": true,
+          "score": 47.42
+        },
+        {
+          "url": "https://job-boards.greenhouse.io/ifoodcarreiras/jobs/8930101002",
+          "company": "iFood",
+          "handle": "@ifood",
+          "title": "Senior Software Engineer (CI/CD Platform)",
+          "seniority": "Sênior",
+          "stacks": [
+            "GitLab CI",
+            "Docker / K8s",
+            "Java / Go / Kotlin"
+          ],
+          "category": "QA, Testes & DevOps",
+          "source": "Greenhouse",
+          "postedAt": "2026-12-09",
+          "isRecognized": true,
+          "score": 47.42
+        }
+      ]
+    },
+    {
+      "eyebrow": "// trilha_02 · vagas verificadas",
+      "heading": "Back-End · Full Stack",
+      "jobs": [
+        {
+          "url": "https://job-boards.greenhouse.io/clara/jobs/5317618007",
+          "company": "Clara",
+          "handle": "@clara",
+          "title": "Senior Backend Engineer · ClarOps",
+          "seniority": "Sênior",
+          "stacks": [
+            "Java / Spring Boot",
+            "Kafka / AWS",
+            "Microsserviços"
+          ],
+          "category": "Back-End & Engenharia",
+          "source": "Greenhouse",
+          "postedAt": "2026-12-04",
+          "isRecognized": true,
+          "score": 42.42
+        },
+        {
+          "url": "https://cashme.inhire.app/vagas/8d7384ce-e248-453f-ac30-6c82d7a82a6d/desenvolvedor-full-stack-senior-100percent-remoto",
+          "company": "CashMe",
+          "handle": "@cashme",
+          "title": "Desenvolvedor Full Stack Sênior",
+          "seniority": "Sênior",
+          "stacks": [
+            "Java / Spring Boot",
+            "React / TypeScript",
+            "JUnit / Jest"
+          ],
+          "category": "Full Stack & Produto",
+          "source": "InHire",
+          "postedAt": "2026-12-10",
+          "isRecognized": false,
+          "score": 23.42
+        }
+      ]
+    },
+    {
+      "eyebrow": "// trilha_03 · vagas verificadas",
+      "heading": "Dados / ML · QA & Testes",
+      "jobs": [
+        {
+          "url": "https://duxcompany.inhire.app/vagas/76333307-c75f-4ffa-b7bc-296d90efdc5a/cientista-de-dados-pleno-remoto",
+          "company": "DUX Company",
+          "handle": "@dux-company",
+          "title": "Cientista de Dados Pleno",
+          "seniority": "Pleno",
+          "stacks": [
+            "Python / ML",
+            "XGBoost / SQL",
+            "GCP / BigQuery"
+          ],
+          "category": "Dados, Cloud & IA",
+          "source": "InHire",
+          "postedAt": "2026-12-10",
+          "isRecognized": false,
+          "score": 35.42
+        },
+        {
+          "url": "https://riachuelo.inhire.app/vagas/466cf833-0c0b-4615-8d2f-2b60673be2c0/analista-de-sistemas-pleno-or-qa",
+          "company": "Riachuelo",
+          "handle": "@riachuelo",
+          "title": "Analista de Sistemas Pleno QA",
+          "seniority": "Pleno",
+          "stacks": [
+            "BDD / APIs REST",
+            "SQL / Kafka",
+            "Robot / Mobile"
+          ],
+          "category": "QA, Testes & DevOps",
+          "source": "InHire",
+          "postedAt": "2026-12-10",
+          "isRecognized": true,
+          "score": 35.42
+        }
+      ]
+    },
+    {
+      "eyebrow": "// trilha_04 · vagas verificadas",
+      "heading": "Front-End Jr · Estágio IA",
+      "jobs": [
+        {
+          "url": "https://mjv.inhire.app/vagas/00c692a6-fb9a-4493-a3d5-9470a36cbe99/dev-front-end-angular-jr",
+          "company": "MJV Technology & Innovation",
+          "handle": "@mjv",
+          "title": "Dev Front-end Angular Júnior",
+          "seniority": "Júnior",
+          "stacks": [
+            "Angular 14+",
+            "TypeScript",
+            "APIs REST"
+          ],
+          "category": "Front-End & Interfaces",
+          "source": "InHire",
+          "postedAt": "2026-12-09",
+          "isRecognized": false,
+          "score": 34.42
+        },
+        {
+          "url": "https://github.com/backend-br/vagas/issues/12508",
+          "company": "hsnlabs",
+          "handle": "@hsnlabs",
+          "title": "Estágio em Engenharia de IA · Python",
+          "seniority": "Estágio",
+          "stacks": [
+            "Python / FastAPI",
+            "MCP / LangChain",
+            "Docker / SQL"
+          ],
+          "category": "Dados, Cloud & IA",
+          "source": "GitHub BR",
+          "postedAt": "2026-12-09",
+          "isRecognized": false,
+          "score": 34.42
+        }
+      ]
+    }
+  ],
+  "caption": "Stone, iFood, Clara e Riachuelo puxam a fila das 8 vagas 100% remotas que separei hoje no Brasil.\n\nEu abri cada link oficial agora de manhã antes de fechar a lista. Deu trabalho. Só nessa checagem caíram vagas já encerradas no portal, uma vaga que exigia presencial em São Paulo e até anúncio marcado como híbrido no interior.\n\nA edição de hoje (10.dez) vai de Estágio a Sênior:\n1. Stone: Senior Software Engineer .NET (C#, Kafka, AWS)\n2. iFood: Senior Software Engineer CI/CD Platform (GitLab CI, Docker, K8s)\n3. Clara: Senior Backend Engineer ClarOps (Java, Spring Boot, Kafka)\n4. CashMe: Desenvolvedor Full Stack Sênior (Java, React, TypeScript)\n5. DUX Company: Cientista de Dados Pleno (Python, SQL, BigQuery)\n6. Riachuelo: Analista de Sistemas Pleno QA (BDD, APIs REST, SQL)\n7. MJV: Dev Front-end Angular Júnior (Angular 14+, TypeScript)\n8. hsnlabs: Estágio em Engenharia de IA (Python, FastAPI, MCP)\n\nQuer os links oficiais direto na sua DM? Comente REMOTO aqui embaixo que eu mando tudo, ou acesse pelo link fixo da bio @devremoto.br. Tá no celular? Salva na bandeirinha pra aplicar com calma no computador.\n\nMe conta nos comentários: qual stack ou nível (Estágio, Júnior, Pleno, Sênior) você quer que eu priorize na curadoria de amanhã?\n\n#vagasremotas #vagastech #homeofficebrasil"
+}
