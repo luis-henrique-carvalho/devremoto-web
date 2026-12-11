@@ -1,5 +1,23 @@
 [
   {
+    "slug": "microsoft-freehand",
+    "title": "Microsoft FreeHand: A Ferramenta Open-Source que Transforma o Dia a Dia Dev",
+    "description": "Pontuação maior (63.2%) e menor custo ($3.41) em 5 benchmarks",
+    "date": "2026-12-12",
+    "category": "DevTools & Ferramentas",
+    "tags": [
+      "DevTools",
+      "OpenSource",
+      "Produtividade",
+      "Tecnologia"
+    ],
+    "author": "Luis Carvalho",
+    "readTime": "4 min de leitura",
+    "githubRepo": "microsoft/FreeHand",
+    "stars": "10.3k",
+    "content": "No ecossistema de tecnologia moderno, ferramentas de código aberto e soluções comunitárias têm substituído softwares comerciais caros com vantagens claras: transparência, velocidade e privacidade.\n\nO **Microsoft FreeHand** é um excelente exemplo dessa transformação.\n\n---\n\n### Principais Recursos e Benefícios\n\n* **01**: 🐚 Só 1 ferramenta bash e prompt enxuto de 200 palavras\n* **02**: 🏆 Maior média (63,2%) em 5 benchmarks contra Claude e Codex\n* **03**: 💸 Menor custo médio por tarefa ($3,23) e execução mais rápida\n* **04**: 📊 Medidor em tempo real de contexto, custo e tempo\n\n---\n\n### Como Começar\n\nPara explorar e testar o projeto no seu ambiente:\n\n```bash\n# Acesse o repositório oficial no GitHub\ngit clone https://github.com/microsoft/FreeHand.git\ncd $(basename \"microsoft/FreeHand\")\n```\n\n---\n\n### Veredito DevRemoto\n\nMais uma solução essencial mapeada pelo radar do DevRemoto para quem busca produtividade, autonomia e ferramentas profissionais gratuitas."
+  },
+  {
     "slug": "fck-data-brokers",
     "title": "DataBroker Remover: A Ferramenta Open-Source que Transforma o Dia a Dia Dev",
     "description": "Um arquivo Python envia pedidos legais de exclusão por você",
