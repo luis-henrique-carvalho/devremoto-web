@@ -1,0 +1,319 @@
+{
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T14:04:00.000Z",
+  "dateLabel": "11.dez",
+  "count": 8,
+  "hook": {
+    "angle": "brand-anchor",
+    "headline": "Stone, iFood, Caju e +5 techs contratando 100% remoto hoje.",
+    "lead": "Links oficiais conferidos hoje para barrar híbrido disfarçado e vaga encerrada. Inclui posição em dólar para o Brasil."
+  },
+  "uniqueStacks": [
+    "Golang",
+    "C# / .NET",
+    "Kotlin / Java",
+    "Python / Dados"
+  ],
+  "senioritySummary": "Pleno → Sênior",
+  "jobs": [
+    {
+      "url": "https://job-boards.greenhouse.io/stone/jobs/8223387003",
+      "company": "Stone",
+      "handle": "@stone",
+      "title": "Software Engineer Pleno GO",
+      "seniority": "Pleno",
+      "stacks": [
+        "Golang",
+        "Kubernetes / AWS",
+        "Microsserviços"
+      ],
+      "category": "Back-End & Engenharia",
+      "source": "Greenhouse",
+      "postedAt": "2026-12-10",
+      "isRecognized": true,
+      "score": 59.42
+    },
+    {
+      "url": "https://job-boards.greenhouse.io/ifoodcarreiras/jobs/8925139002",
+      "company": "iFood",
+      "handle": "@ifood",
+      "title": "Senior Software Engineer - DevEx",
+      "seniority": "Sênior",
+      "stacks": [
+        "Java / Kotlin / Go",
+        "Docker / K8s",
+        "IA Aplicada / SDLC"
+      ],
+      "category": "Back-End & Engenharia",
+      "source": "Greenhouse",
+      "postedAt": "2026-12-09",
+      "isRecognized": true,
+      "score": 46.42
+    },
+    {
+      "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwMDg3OTUsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar",
+      "company": "FCamara",
+      "handle": "@fcamara",
+      "title": "Desenvolvedor Fullstack .NET - Pleno",
+      "seniority": "Pleno",
+      "stacks": [
+        "C# / .NET Core",
+        "React / Next.js",
+        "AWS / RabbitMQ"
+      ],
+      "category": "Full Stack & Produto",
+      "source": "Gupy",
+      "postedAt": "2026-12-11",
+      "isRecognized": true,
+      "score": 60.42
+    },
+    {
+      "url": "https://job-boards.greenhouse.io/sezzle/jobs/7544020003",
+      "company": "Sezzle",
+      "handle": "@sezzle",
+      "title": "Software Engineer II (Accounting · Brazil)",
+      "seniority": "Pleno",
+      "stacks": [
+        "Golang / Python",
+        "React / TypeScript",
+        "USD $2.8k-$6k"
+      ],
+      "category": "Full Stack & Produto",
+      "source": "Greenhouse",
+      "postedAt": "2026-12-10",
+      "isRecognized": false,
+      "score": 34.42
+    },
+    {
+      "url": "https://pagseguro.gupy.io/job/eyJqb2JJZCI6MTI5MDQ0MjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "company": "PagBank",
+      "handle": "@pagbank",
+      "title": "Engenheiro de Software Pl. (Android)",
+      "seniority": "Pleno",
+      "stacks": [
+        "Kotlin / Android",
+        "Mobile Apps",
+        "Gupy"
+      ],
+      "category": "Mobile & Apps",
+      "source": "Gupy",
+      "postedAt": "2026-12-10",
+      "isRecognized": false,
+      "score": 34.42
+    },
+    {
+      "url": "https://zallpy.inhire.app/vagas/bfed9c73-0b3e-4dba-8be2-ba1f1de34688/pessoa-desenvolvedora-back-end-java-pleno",
+      "company": "Zallpy Digital",
+      "handle": "@zallpy-digital",
+      "title": "Pessoa Desenvolvedora Back-end Java Pleno",
+      "seniority": "Pleno",
+      "stacks": [
+        "Java",
+        "APIs / Back-End",
+        "InHire"
+      ],
+      "category": "Java, .NET & Enterprise",
+      "source": "InHire",
+      "postedAt": "2026-12-04",
+      "isRecognized": false,
+      "score": 28.42
+    },
+    {
+      "url": "https://caju.gupy.io/job/eyJqb2JJZCI6MTI5NTU1ODEsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar",
+      "company": "Caju",
+      "handle": "@caju",
+      "title": "Pessoa Analista de Dados Sênior de Crédito",
+      "seniority": "Sênior",
+      "stacks": [
+        "Python / SQL",
+        "Modelagem / Risco",
+        "Crédito / Analytics"
+      ],
+      "category": "Dados, Cloud & IA",
+      "source": "Gupy",
+      "postedAt": "2026-12-11",
+      "isRecognized": true,
+      "score": 48.42
+    },
+    {
+      "url": "https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwMTc5MjksInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar",
+      "company": "AI/R (Air Company)",
+      "handle": "@air-company",
+      "title": "Data Engineer (Databricks) Pleno",
+      "seniority": "Pleno",
+      "stacks": [
+        "Databricks / PySpark",
+        "Python / SQL",
+        "Azure Data Lake"
+      ],
+      "category": "Dados, Cloud & IA",
+      "source": "Gupy",
+      "postedAt": "2026-12-11",
+      "isRecognized": false,
+      "score": 35.42
+    }
+  ],
+  "slidesPairs": [
+    {
+      "eyebrow": "// trilha_01 · vagas verificadas",
+      "heading": "Back-End · Golang & DevEx",
+      "jobs": [
+        {
+          "url": "https://job-boards.greenhouse.io/stone/jobs/8223387003",
+          "company": "Stone",
+          "handle": "@stone",
+          "title": "Software Engineer Pleno GO",
+          "seniority": "Pleno",
+          "stacks": [
+            "Golang",
+            "Kubernetes / AWS",
+            "Microsserviços"
+          ],
+          "category": "Back-End & Engenharia",
+          "source": "Greenhouse",
+          "postedAt": "2026-12-10",
+          "isRecognized": true,
+          "score": 59.42
+        },
+        {
+          "url": "https://job-boards.greenhouse.io/ifoodcarreiras/jobs/8925139002",
+          "company": "iFood",
+          "handle": "@ifood",
+          "title": "Senior Software Engineer - DevEx",
+          "seniority": "Sênior",
+          "stacks": [
+            "Java / Kotlin / Go",
+            "Docker / K8s",
+            "IA Aplicada / SDLC"
+          ],
+          "category": "Back-End & Engenharia",
+          "source": "Greenhouse",
+          "postedAt": "2026-12-09",
+          "isRecognized": true,
+          "score": 46.42
+        }
+      ]
+    },
+    {
+      "eyebrow": "// trilha_02 · vagas verificadas",
+      "heading": "Full Stack · .NET & USD",
+      "jobs": [
+        {
+          "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwMDg3OTUsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar",
+          "company": "FCamara",
+          "handle": "@fcamara",
+          "title": "Desenvolvedor Fullstack .NET - Pleno",
+          "seniority": "Pleno",
+          "stacks": [
+            "C# / .NET Core",
+            "React / Next.js",
+            "AWS / RabbitMQ"
+          ],
+          "category": "Full Stack & Produto",
+          "source": "Gupy",
+          "postedAt": "2026-12-11",
+          "isRecognized": true,
+          "score": 60.42
+        },
+        {
+          "url": "https://job-boards.greenhouse.io/sezzle/jobs/7544020003",
+          "company": "Sezzle",
+          "handle": "@sezzle",
+          "title": "Software Engineer II (Accounting · Brazil)",
+          "seniority": "Pleno",
+          "stacks": [
+            "Golang / Python",
+            "React / TypeScript",
+            "USD $2.8k-$6k"
+          ],
+          "category": "Full Stack & Produto",
+          "source": "Greenhouse",
+          "postedAt": "2026-12-10",
+          "isRecognized": false,
+          "score": 34.42
+        }
+      ]
+    },
+    {
+      "eyebrow": "// trilha_03 · vagas verificadas",
+      "heading": "Mobile · Java Back-End",
+      "jobs": [
+        {
+          "url": "https://pagseguro.gupy.io/job/eyJqb2JJZCI6MTI5MDQ0MjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+          "company": "PagBank",
+          "handle": "@pagbank",
+          "title": "Engenheiro de Software Pl. (Android)",
+          "seniority": "Pleno",
+          "stacks": [
+            "Kotlin / Android",
+            "Mobile Apps",
+            "Gupy"
+          ],
+          "category": "Mobile & Apps",
+          "source": "Gupy",
+          "postedAt": "2026-12-10",
+          "isRecognized": false,
+          "score": 34.42
+        },
+        {
+          "url": "https://zallpy.inhire.app/vagas/bfed9c73-0b3e-4dba-8be2-ba1f1de34688/pessoa-desenvolvedora-back-end-java-pleno",
+          "company": "Zallpy Digital",
+          "handle": "@zallpy-digital",
+          "title": "Pessoa Desenvolvedora Back-end Java Pleno",
+          "seniority": "Pleno",
+          "stacks": [
+            "Java",
+            "APIs / Back-End",
+            "InHire"
+          ],
+          "category": "Java, .NET & Enterprise",
+          "source": "InHire",
+          "postedAt": "2026-12-04",
+          "isRecognized": false,
+          "score": 28.42
+        }
+      ]
+    },
+    {
+      "eyebrow": "// trilha_04 · vagas verificadas",
+      "heading": "Dados & IA · Cloud",
+      "jobs": [
+        {
+          "url": "https://caju.gupy.io/job/eyJqb2JJZCI6MTI5NTU1ODEsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar",
+          "company": "Caju",
+          "handle": "@caju",
+          "title": "Pessoa Analista de Dados Sênior de Crédito",
+          "seniority": "Sênior",
+          "stacks": [
+            "Python / SQL",
+            "Modelagem / Risco",
+            "Crédito / Analytics"
+          ],
+          "category": "Dados, Cloud & IA",
+          "source": "Gupy",
+          "postedAt": "2026-12-11",
+          "isRecognized": true,
+          "score": 48.42
+        },
+        {
+          "url": "https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwMTc5MjksInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar",
+          "company": "AI/R (Air Company)",
+          "handle": "@air-company",
+          "title": "Data Engineer (Databricks) Pleno",
+          "seniority": "Pleno",
+          "stacks": [
+            "Databricks / PySpark",
+            "Python / SQL",
+            "Azure Data Lake"
+          ],
+          "category": "Dados, Cloud & IA",
+          "source": "Gupy",
+          "postedAt": "2026-12-11",
+          "isRecognized": false,
+          "score": 35.42
+        }
+      ]
+    }
+  ],
+  "caption": "Stone, iFood, Caju e PagBank puxam a lista das 8 vagas 100% remotas que separei hoje no Brasil.\n\nAbri os links oficiais um por um antes de fechar a edição. Nessa triagem ficaram de fora vagas já encerradas no portal, uma posição em IA que cobrava presencial em Campinas e outra que pedia trabalho em São Paulo.\n\nA seleção de hoje (11.dez) reúne oportunidades Pleno e Sênior em Back-End, Full Stack, Mobile e Dados:\n1. Stone: Software Engineer Pleno GO (Golang, Kubernetes, AWS)\n2. iFood: Senior Software Engineer DevEx (Java, Kotlin, Go, Docker)\n3. FCamara: Desenvolvedor Fullstack .NET Pleno (C#, React, Next.js, AWS)\n4. Sezzle: Software Engineer II Brasil (Golang, Python, React, USD 2.8k a 6k)\n5. PagBank: Engenheiro de Software Pleno Android (Kotlin, Mobile)\n6. Zallpy Digital: Pessoa Desenvolvedora Back-end Java Pleno (Java, APIs)\n7. Caju: Pessoa Analista de Dados Sênior de Crédito (Python, SQL, Risco)\n8. AI/R: Data Engineer Databricks Pleno (Databricks, PySpark, Azure)\n\nQuer receber os links oficiais na sua DM? Comente REMOTO aqui embaixo que eu te envio, ou acesse direto pelo link fixo da bio @devremoto.br. Tá no celular? Salva na bandeirinha pra aplicar depois com calma no computador.\n\nMe conta nos comentários: qual stack ou nível (Júnior, Pleno ou Sênior) você quer ver na curadoria de amanhã?\n\n#vagasremotas #vagastech #homeofficebrasil"
+}
