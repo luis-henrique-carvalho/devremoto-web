@@ -1,322 +1,322 @@
 [
   {
     "date": "2026-12-13",
-    "generatedAt": "2026-12-13T12:35:00.000Z",
+    "generatedAt": "2026-12-13T14:05:00.000Z",
     "dateLabel": "13.dez",
     "count": 8,
     "hook": {
-      "angle": "jr-pleno-spotlight",
-      "headline": "O remoto não acabou: 8 vagas abertas hoje do Júnior ao Sênior.",
-      "lead": "Conferimos link por link para barrar híbrido disfarçado e vaga encerrada. Inclui QA Júnior na Motorola, IA e duas posições em dólar."
+      "angle": "anti-hibrido",
+      "headline": "8 empresas tech contratando 100% remoto hoje no Brasil.",
+      "lead": "Zero híbrido disfarçado e zero link expirado. Validamos cada página oficial antes de fechar a seleção, de Pleno a Especialista."
     },
     "uniqueStacks": [
-      "Angular / USD",
-      "Python / IA",
-      "C# / .NET 8",
-      "Flutter / QA"
+      "Java / IA",
+      "C# / .NET",
+      "React Native / iOS",
+      "Databricks / Python"
     ],
-    "senioritySummary": "Júnior → Sênior",
+    "senioritySummary": "Pleno → Especialista",
     "jobs": [
       {
-        "url": "https://programathor.com.br/jobs/33936-full-stack-developer-angular-sql-server-azure-usd-based-pay",
-        "company": "Strider",
-        "handle": "@strider",
-        "title": "Full-stack Developer Angular + SQL Server + Azure",
-        "seniority": "Sênior",
-        "stacks": [
-          "Angular",
-          "C# / ASP.NET",
-          "Azure · USD"
-        ],
-        "category": "Full Stack & Produto",
-        "source": "ProgramaThor",
-        "postedAt": "2026-11-25",
-        "isRecognized": false,
-        "score": 48
-      },
-      {
-        "url": "https://job-boards.greenhouse.io/sezzle/jobs/8061234003",
-        "company": "Sezzle",
-        "handle": "@sezzle",
-        "title": "Data Engineer II, Credit Reporting",
+        "url": "https://vivo.gupy.io/job/eyJqb2JJZCI6MTI5ODMwMTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+        "company": "Vivo",
+        "handle": "@vivo",
+        "title": "DevOps Pleno (100% Remota)",
         "seniority": "Pleno",
         "stacks": [
-          "Python / SQL",
-          "Data Pipelines",
-          "USD $2.8k-$4.5k"
-        ],
-        "category": "Dados, Cloud & IA",
-        "source": "Greenhouse",
-        "postedAt": "2026-12-10",
-        "isRecognized": false,
-        "score": 46
-      },
-      {
-        "url": "https://jobs.gem.com/felix/am9icG9zdDoRrZYRVifkPE94UidNoElU",
-        "company": "Félix",
-        "handle": "@felix",
-        "title": "Engineering Manager (Mobile App)",
-        "seniority": "Sênior",
-        "stacks": [
-          "React Native",
-          "iOS / Android",
-          "Fintech Series C"
-        ],
-        "category": "Mobile & Apps",
-        "source": "Portal Direto",
-        "postedAt": "2026-12-11",
-        "isRecognized": false,
-        "score": 44
-      },
-      {
-        "url": "https://peers.inhire.app/peers-solutions/vagas/b6ac3d0d-e586-4aac-8a79-98e81e886afc/pool-de-talentos-desenvolvedor-net-e-flutter",
-        "company": "Peers Solutions",
-        "handle": "@peers-solutions",
-        "title": "Analista de Sistemas Pleno (.NET e Flutter)",
-        "seniority": "Pleno",
-        "stacks": [
-          ".NET Core",
-          "Flutter",
-          "SQL Server / REST"
-        ],
-        "category": "Mobile & Apps",
-        "source": "InHire",
-        "postedAt": "2026-12-08",
-        "isRecognized": false,
-        "score": 42
-      },
-      {
-        "url": "https://projectivaholding.inhire.app/vagas/36178df1-5aa5-4d5a-a033-bba1bcc313db/desenvolvedora-de-software-pleno-integracoes-e-ia",
-        "company": "Projectiva Holding",
-        "handle": "@projectiva-holding",
-        "title": "Dev de Software Pleno · Integrações e IA",
-        "seniority": "Pleno",
-        "stacks": [
-          "Python / FastAPI",
-          "Agentes de IA",
-          "PostgreSQL / Docker"
-        ],
-        "category": "Dados, Cloud & IA",
-        "source": "InHire",
-        "postedAt": "2026-12-11",
-        "isRecognized": false,
-        "score": 43
-      },
-      {
-        "url": "https://verity.gupy.io/job/eyJqb2JJZCI6MTMwMjA5MDUsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar",
-        "company": "Verity",
-        "handle": "@verity",
-        "title": ".NET Backend Developer Pleno",
-        "seniority": "Pleno",
-        "stacks": [
-          "C# / .NET 8",
-          "APIs REST",
-          "Dynatrace / Testes"
-        ],
-        "category": "Java, .NET & Enterprise",
-        "source": "Gupy",
-        "postedAt": "2026-12-11",
-        "isRecognized": false,
-        "score": 41
-      },
-      {
-        "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Brazil-Remote-Work/Junior-Manual-QA-Analyst_R71318-1/apply/autofillWithResume",
-        "company": "Motorola Solutions",
-        "handle": "@motorola-solutions",
-        "title": "Junior Manual QA Analyst",
-        "seniority": "Júnior",
-        "stacks": [
-          "QA Manual",
-          "Linux / Windows",
-          "SQL / Testes"
+          "Java",
+          "GitLab CI/CD",
+          "SQL / MongoDB"
         ],
         "category": "QA, Testes & DevOps",
-        "source": "Portal Direto",
-        "postedAt": "2026-12-11",
+        "source": "Gupy",
+        "postedAt": "2026-12-09",
         "isRecognized": true,
-        "score": 50
+        "score": 56.42
       },
       {
-        "url": "https://softplan.gupy.io/job/eyJqb2JJZCI6MTI5NzIxMTgsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar",
-        "company": "Softplan + Starian",
-        "handle": "@softplan-starian",
-        "title": "Pessoa Administradora de Banco de Dados Pl",
+        "url": "https://jobs.lever.co/ciandt/0cc26147-4654-4db5-911e-1b972fba0997?utm_source=remotar",
+        "company": "CI&T",
+        "handle": "@ci-e-t",
+        "title": "AI Engineer (Software Architect) Java",
+        "seniority": "Especialista",
+        "stacks": [
+          "Java",
+          "IA / GenAI",
+          "Arquitetura"
+        ],
+        "category": "Dados, Cloud & IA",
+        "source": "Lever",
+        "postedAt": "2026-11-17",
+        "isRecognized": true,
+        "score": 45
+      },
+      {
+        "url": "https://insi.jobs.recrut.ai/vagas/job/C45PJS",
+        "company": "Insi",
+        "handle": "@insi",
+        "title": "Desenvolvedor Backend .NET Pleno",
         "seniority": "Pleno",
         "stacks": [
-          "Oracle / PostgreSQL",
-          "SQL Server / MySQL",
-          "DBA Produção"
+          "C# / .NET",
+          "APIs REST",
+          "Microsserviços"
+        ],
+        "category": "Java, .NET & Enterprise",
+        "source": "Portal Direto",
+        "postedAt": "2026-12-09",
+        "isRecognized": false,
+        "score": 31.42
+      },
+      {
+        "url": "https://peers.inhire.app/peers-solutions/vagas/6ce98188-a97f-4e59-8653-fcb5934075a1/desenvolvedor-salesforce-pleno",
+        "company": "Peers Solutions",
+        "handle": "@peers-solutions",
+        "title": "Desenvolvedor Salesforce Pleno",
+        "seniority": "Pleno",
+        "stacks": [
+          "Salesforce / Apex",
+          "LWC",
+          "SOQL"
+        ],
+        "category": "Back-End & Engenharia",
+        "source": "InHire",
+        "postedAt": "2026-12-09",
+        "isRecognized": false,
+        "score": 31.42
+      },
+      {
+        "url": "https://jobs.recrutei.com.br/3am-it-services-2/vacancy/168995-desenvolvedora-mobile-react-nativetypescriptiosandroid",
+        "company": "3AM IT Services",
+        "handle": "@3am-it-services",
+        "title": "Desenvolvedor(a) Mobile React Native",
+        "seniority": "Pleno / Sênior",
+        "stacks": [
+          "React Native",
+          "TypeScript",
+          "iOS / Android"
+        ],
+        "category": "Mobile & Apps",
+        "source": "Portal Direto",
+        "postedAt": "2026-12-09",
+        "isRecognized": false,
+        "score": 29.42
+      },
+      {
+        "url": "https://www.linkedin.com/jobs/view/4499382891/",
+        "company": "Foursys",
+        "handle": "@foursys",
+        "title": "Desenvolvedor iOS (Remoto)",
+        "seniority": "Pleno / Sênior",
+        "stacks": [
+          "Swift / iOS",
+          "Mobile Nativo",
+          "LinkedIn"
+        ],
+        "category": "Mobile & Apps",
+        "source": "LinkedIn",
+        "postedAt": "2026-12-10",
+        "isRecognized": true,
+        "score": 35.42
+      },
+      {
+        "url": "https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwMTI3ODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+        "company": "AI/R",
+        "handle": "@ai-r",
+        "title": "Engenheiro de Dados (Databricks/Kafka) Pleno",
+        "seniority": "Pleno",
+        "stacks": [
+          "Databricks",
+          "Kafka / RabbitMQ",
+          "Python / SQL"
         ],
         "category": "Dados, Cloud & IA",
         "source": "Gupy",
-        "postedAt": "2026-12-04",
+        "postedAt": "2026-12-10",
         "isRecognized": false,
-        "score": 39
+        "score": 32.42
+      },
+      {
+        "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTMwMTg1OTMsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar",
+        "company": "Stefanini Group",
+        "handle": "@stefanini-group",
+        "title": "Cientista de Dados Pleno · Preditiva",
+        "seniority": "Pleno",
+        "stacks": [
+          "Python / ML",
+          "SQL",
+          "Scikit-learn"
+        ],
+        "category": "Dados, Cloud & IA",
+        "source": "Gupy",
+        "postedAt": "2026-12-11",
+        "isRecognized": true,
+        "score": 38.42
       }
     ],
     "slidesPairs": [
       {
         "eyebrow": "// trilha_01 · vagas verificadas",
-        "heading": "Full Stack & Dados em USD",
+        "heading": "DevOps, Cloud & Arquitetura IA",
         "jobs": [
           {
-            "url": "https://programathor.com.br/jobs/33936-full-stack-developer-angular-sql-server-azure-usd-based-pay",
-            "company": "Strider",
-            "handle": "@strider",
-            "title": "Full-stack Developer Angular + SQL Server + Azure",
-            "seniority": "Sênior",
-            "stacks": [
-              "Angular",
-              "C# / ASP.NET",
-              "Azure · USD"
-            ],
-            "category": "Full Stack & Produto",
-            "source": "ProgramaThor",
-            "postedAt": "2026-11-25",
-            "isRecognized": false,
-            "score": 48
-          },
-          {
-            "url": "https://job-boards.greenhouse.io/sezzle/jobs/8061234003",
-            "company": "Sezzle",
-            "handle": "@sezzle",
-            "title": "Data Engineer II, Credit Reporting",
+            "url": "https://vivo.gupy.io/job/eyJqb2JJZCI6MTI5ODMwMTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+            "company": "Vivo",
+            "handle": "@vivo",
+            "title": "DevOps Pleno (100% Remota)",
             "seniority": "Pleno",
             "stacks": [
-              "Python / SQL",
-              "Data Pipelines",
-              "USD $2.8k-$4.5k"
+              "Java",
+              "GitLab CI/CD",
+              "SQL / MongoDB"
+            ],
+            "category": "QA, Testes & DevOps",
+            "source": "Gupy",
+            "postedAt": "2026-12-09",
+            "isRecognized": true,
+            "score": 56.42
+          },
+          {
+            "url": "https://jobs.lever.co/ciandt/0cc26147-4654-4db5-911e-1b972fba0997?utm_source=remotar",
+            "company": "CI&T",
+            "handle": "@ci-e-t",
+            "title": "AI Engineer (Software Architect) Java",
+            "seniority": "Especialista",
+            "stacks": [
+              "Java",
+              "IA / GenAI",
+              "Arquitetura"
             ],
             "category": "Dados, Cloud & IA",
-            "source": "Greenhouse",
-            "postedAt": "2026-12-10",
-            "isRecognized": false,
-            "score": 46
+            "source": "Lever",
+            "postedAt": "2026-11-17",
+            "isRecognized": true,
+            "score": 45
           }
         ]
       },
       {
         "eyebrow": "// trilha_02 · vagas verificadas",
-        "heading": "Mobile & Apps",
+        "heading": "Back-End .NET & Salesforce",
         "jobs": [
           {
-            "url": "https://jobs.gem.com/felix/am9icG9zdDoRrZYRVifkPE94UidNoElU",
-            "company": "Félix",
-            "handle": "@felix",
-            "title": "Engineering Manager (Mobile App)",
-            "seniority": "Sênior",
-            "stacks": [
-              "React Native",
-              "iOS / Android",
-              "Fintech Series C"
-            ],
-            "category": "Mobile & Apps",
-            "source": "Portal Direto",
-            "postedAt": "2026-12-11",
-            "isRecognized": false,
-            "score": 44
-          },
-          {
-            "url": "https://peers.inhire.app/peers-solutions/vagas/b6ac3d0d-e586-4aac-8a79-98e81e886afc/pool-de-talentos-desenvolvedor-net-e-flutter",
-            "company": "Peers Solutions",
-            "handle": "@peers-solutions",
-            "title": "Analista de Sistemas Pleno (.NET e Flutter)",
+            "url": "https://insi.jobs.recrut.ai/vagas/job/C45PJS",
+            "company": "Insi",
+            "handle": "@insi",
+            "title": "Desenvolvedor Backend .NET Pleno",
             "seniority": "Pleno",
             "stacks": [
-              ".NET Core",
-              "Flutter",
-              "SQL Server / REST"
+              "C# / .NET",
+              "APIs REST",
+              "Microsserviços"
             ],
-            "category": "Mobile & Apps",
-            "source": "InHire",
-            "postedAt": "2026-12-08",
+            "category": "Java, .NET & Enterprise",
+            "source": "Portal Direto",
+            "postedAt": "2026-12-09",
             "isRecognized": false,
-            "score": 42
+            "score": 31.42
+          },
+          {
+            "url": "https://peers.inhire.app/peers-solutions/vagas/6ce98188-a97f-4e59-8653-fcb5934075a1/desenvolvedor-salesforce-pleno",
+            "company": "Peers Solutions",
+            "handle": "@peers-solutions",
+            "title": "Desenvolvedor Salesforce Pleno",
+            "seniority": "Pleno",
+            "stacks": [
+              "Salesforce / Apex",
+              "LWC",
+              "SOQL"
+            ],
+            "category": "Back-End & Engenharia",
+            "source": "InHire",
+            "postedAt": "2026-12-09",
+            "isRecognized": false,
+            "score": 31.42
           }
         ]
       },
       {
         "eyebrow": "// trilha_03 · vagas verificadas",
-        "heading": "IA Aplicada & .NET",
+        "heading": "Mobile · React Native & iOS",
         "jobs": [
           {
-            "url": "https://projectivaholding.inhire.app/vagas/36178df1-5aa5-4d5a-a033-bba1bcc313db/desenvolvedora-de-software-pleno-integracoes-e-ia",
-            "company": "Projectiva Holding",
-            "handle": "@projectiva-holding",
-            "title": "Dev de Software Pleno · Integrações e IA",
-            "seniority": "Pleno",
+            "url": "https://jobs.recrutei.com.br/3am-it-services-2/vacancy/168995-desenvolvedora-mobile-react-nativetypescriptiosandroid",
+            "company": "3AM IT Services",
+            "handle": "@3am-it-services",
+            "title": "Desenvolvedor(a) Mobile React Native",
+            "seniority": "Pleno / Sênior",
             "stacks": [
-              "Python / FastAPI",
-              "Agentes de IA",
-              "PostgreSQL / Docker"
+              "React Native",
+              "TypeScript",
+              "iOS / Android"
             ],
-            "category": "Dados, Cloud & IA",
-            "source": "InHire",
-            "postedAt": "2026-12-11",
+            "category": "Mobile & Apps",
+            "source": "Portal Direto",
+            "postedAt": "2026-12-09",
             "isRecognized": false,
-            "score": 43
+            "score": 29.42
           },
           {
-            "url": "https://verity.gupy.io/job/eyJqb2JJZCI6MTMwMjA5MDUsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar",
-            "company": "Verity",
-            "handle": "@verity",
-            "title": ".NET Backend Developer Pleno",
-            "seniority": "Pleno",
+            "url": "https://www.linkedin.com/jobs/view/4499382891/",
+            "company": "Foursys",
+            "handle": "@foursys",
+            "title": "Desenvolvedor iOS (Remoto)",
+            "seniority": "Pleno / Sênior",
             "stacks": [
-              "C# / .NET 8",
-              "APIs REST",
-              "Dynatrace / Testes"
+              "Swift / iOS",
+              "Mobile Nativo",
+              "LinkedIn"
             ],
-            "category": "Java, .NET & Enterprise",
-            "source": "Gupy",
-            "postedAt": "2026-12-11",
-            "isRecognized": false,
-            "score": 41
+            "category": "Mobile & Apps",
+            "source": "LinkedIn",
+            "postedAt": "2026-12-10",
+            "isRecognized": true,
+            "score": 35.42
           }
         ]
       },
       {
         "eyebrow": "// trilha_04 · vagas verificadas",
-        "heading": "QA Júnior & Banco de Dados",
+        "heading": "Engenharia & Ciência de Dados",
         "jobs": [
           {
-            "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Brazil-Remote-Work/Junior-Manual-QA-Analyst_R71318-1/apply/autofillWithResume",
-            "company": "Motorola Solutions",
-            "handle": "@motorola-solutions",
-            "title": "Junior Manual QA Analyst",
-            "seniority": "Júnior",
-            "stacks": [
-              "QA Manual",
-              "Linux / Windows",
-              "SQL / Testes"
-            ],
-            "category": "QA, Testes & DevOps",
-            "source": "Portal Direto",
-            "postedAt": "2026-12-11",
-            "isRecognized": true,
-            "score": 50
-          },
-          {
-            "url": "https://softplan.gupy.io/job/eyJqb2JJZCI6MTI5NzIxMTgsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar",
-            "company": "Softplan + Starian",
-            "handle": "@softplan-starian",
-            "title": "Pessoa Administradora de Banco de Dados Pl",
+            "url": "https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwMTI3ODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+            "company": "AI/R",
+            "handle": "@ai-r",
+            "title": "Engenheiro de Dados (Databricks/Kafka) Pleno",
             "seniority": "Pleno",
             "stacks": [
-              "Oracle / PostgreSQL",
-              "SQL Server / MySQL",
-              "DBA Produção"
+              "Databricks",
+              "Kafka / RabbitMQ",
+              "Python / SQL"
             ],
             "category": "Dados, Cloud & IA",
             "source": "Gupy",
-            "postedAt": "2026-12-04",
+            "postedAt": "2026-12-10",
             "isRecognized": false,
-            "score": 39
+            "score": 32.42
+          },
+          {
+            "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTMwMTg1OTMsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar",
+            "company": "Stefanini Group",
+            "handle": "@stefanini-group",
+            "title": "Cientista de Dados Pleno · Preditiva",
+            "seniority": "Pleno",
+            "stacks": [
+              "Python / ML",
+              "SQL",
+              "Scikit-learn"
+            ],
+            "category": "Dados, Cloud & IA",
+            "source": "Gupy",
+            "postedAt": "2026-12-11",
+            "isRecognized": true,
+            "score": 38.42
           }
         ]
       }
     ],
-    "caption": "Motorola Solutions, Strider, Sezzle e Félix puxam a lista das 8 vagas 100% remotas que separei hoje no Brasil.\n\nEu abri cada link oficial antes de fechar a edição. Nessa triagem ficaram de fora vagas já encerradas no portal, uma posição que pedia presencial para quem mora na região de Campinas e anúncios marcados como remotos que cobravam modelo híbrido em São Paulo, Recife e São José dos Campos.\n\nA lista de hoje (13.dez) vai do Júnior ao Sênior e traz duas posições pagando em dólar:\n1. Strider: Full-stack Developer Angular + SQL Server + Azure (Sênior, USD)\n2. Sezzle: Data Engineer II, Credit Reporting (Pleno, USD 2.8k a 4.5k/mês)\n3. Félix: Engineering Manager Mobile App (Sênior, React Native / Fintech)\n4. Peers Solutions: Analista de Sistemas Pleno (.NET Core e Flutter)\n5. Projectiva Holding: Dev de Software Pleno, Integrações e IA (Python / FastAPI)\n6. Verity: .NET Backend Developer Pleno (C# / .NET 8 / APIs)\n7. Motorola Solutions: Junior Manual QA Analyst (Júnior, Linux / SQL)\n8. Softplan + Starian: Pessoa Administradora de Banco de Dados Pleno (Oracle / PostgreSQL)\n\nQuer receber os links oficiais na sua DM? Comente REMOTO aqui embaixo que eu te envio, ou acesse agora pelo link fixo na bio @devremoto.br. Tá no celular? Salva na bandeirinha pra aplicar depois com calma no computador.\n\nMe conta nos comentários: qual stack ou nível (Júnior, Pleno ou Sênior) você quer ver na próxima curadoria?\n\n#vagasremotas #vagastech #homeofficebrasil"
+    "caption": "Vivo, CI&T, Stefanini Group, Foursys e outras 4 empresas estão com vagas 100% remotas abertas hoje no Brasil.\n\nSem pegadinha. Conferimos link por link nas páginas oficiais para cortar vagas encerradas e qualquer modelo híbrido disfarçado no texto.\n\nDestaques de hoje (13.dez):\n- Vivo: DevOps Pleno 100% Remota (Java, GitLab CI/CD e SQL/MongoDB)\n- CI&T: AI Engineer e Software Architect Java em GenAI (Especialista)\n- Insi: Desenvolvedor Backend .NET Pleno com foco em APIs REST e microsserviços\n- Peers Solutions: Desenvolvedor Salesforce Pleno (Apex, LWC e SOQL)\n- 3AM IT Services: Desenvolvedor(a) Mobile React Native e TypeScript (Pleno/Sênior)\n- Foursys: Desenvolvedor iOS remoto para atuar com Swift nativo\n- AI/R: Engenheiro de Dados Pleno com Databricks, Kafka e Python\n- Stefanini Group: Cientista de Dados Pleno para modelagem preditiva e ML\n\nComo pegar os links oficiais:\nComente REMOTO aqui embaixo para receber a lista clicável na DM, ou acesse direto pelo link fixo na bio @devremoto.br. Vendo pelo celular? Salve o post na bandeirinha para aplicar depois pelo computador.\n\nQual stack você quer ver mais no radar de amanhã? Conta aqui embaixo para a gente priorizar.\n\n#vagasremotas #vagastech #homeofficebrasil"
   },
   {
     "date": "2026-12-11",
