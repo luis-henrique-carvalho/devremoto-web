@@ -1,5 +1,324 @@
 [
   {
+    "date": "2026-12-13",
+    "generatedAt": "2026-12-13T12:35:00.000Z",
+    "dateLabel": "13.dez",
+    "count": 8,
+    "hook": {
+      "angle": "jr-pleno-spotlight",
+      "headline": "O remoto não acabou: 8 vagas abertas hoje do Júnior ao Sênior.",
+      "lead": "Conferimos link por link para barrar híbrido disfarçado e vaga encerrada. Inclui QA Júnior na Motorola, IA e duas posições em dólar."
+    },
+    "uniqueStacks": [
+      "Angular / USD",
+      "Python / IA",
+      "C# / .NET 8",
+      "Flutter / QA"
+    ],
+    "senioritySummary": "Júnior → Sênior",
+    "jobs": [
+      {
+        "url": "https://programathor.com.br/jobs/33936-full-stack-developer-angular-sql-server-azure-usd-based-pay",
+        "company": "Strider",
+        "handle": "@strider",
+        "title": "Full-stack Developer Angular + SQL Server + Azure",
+        "seniority": "Sênior",
+        "stacks": [
+          "Angular",
+          "C# / ASP.NET",
+          "Azure · USD"
+        ],
+        "category": "Full Stack & Produto",
+        "source": "ProgramaThor",
+        "postedAt": "2026-11-25",
+        "isRecognized": false,
+        "score": 48
+      },
+      {
+        "url": "https://job-boards.greenhouse.io/sezzle/jobs/8061234003",
+        "company": "Sezzle",
+        "handle": "@sezzle",
+        "title": "Data Engineer II, Credit Reporting",
+        "seniority": "Pleno",
+        "stacks": [
+          "Python / SQL",
+          "Data Pipelines",
+          "USD $2.8k-$4.5k"
+        ],
+        "category": "Dados, Cloud & IA",
+        "source": "Greenhouse",
+        "postedAt": "2026-12-10",
+        "isRecognized": false,
+        "score": 46
+      },
+      {
+        "url": "https://jobs.gem.com/felix/am9icG9zdDoRrZYRVifkPE94UidNoElU",
+        "company": "Félix",
+        "handle": "@felix",
+        "title": "Engineering Manager (Mobile App)",
+        "seniority": "Sênior",
+        "stacks": [
+          "React Native",
+          "iOS / Android",
+          "Fintech Series C"
+        ],
+        "category": "Mobile & Apps",
+        "source": "Portal Direto",
+        "postedAt": "2026-12-11",
+        "isRecognized": false,
+        "score": 44
+      },
+      {
+        "url": "https://peers.inhire.app/peers-solutions/vagas/b6ac3d0d-e586-4aac-8a79-98e81e886afc/pool-de-talentos-desenvolvedor-net-e-flutter",
+        "company": "Peers Solutions",
+        "handle": "@peers-solutions",
+        "title": "Analista de Sistemas Pleno (.NET e Flutter)",
+        "seniority": "Pleno",
+        "stacks": [
+          ".NET Core",
+          "Flutter",
+          "SQL Server / REST"
+        ],
+        "category": "Mobile & Apps",
+        "source": "InHire",
+        "postedAt": "2026-12-08",
+        "isRecognized": false,
+        "score": 42
+      },
+      {
+        "url": "https://projectivaholding.inhire.app/vagas/36178df1-5aa5-4d5a-a033-bba1bcc313db/desenvolvedora-de-software-pleno-integracoes-e-ia",
+        "company": "Projectiva Holding",
+        "handle": "@projectiva-holding",
+        "title": "Dev de Software Pleno · Integrações e IA",
+        "seniority": "Pleno",
+        "stacks": [
+          "Python / FastAPI",
+          "Agentes de IA",
+          "PostgreSQL / Docker"
+        ],
+        "category": "Dados, Cloud & IA",
+        "source": "InHire",
+        "postedAt": "2026-12-11",
+        "isRecognized": false,
+        "score": 43
+      },
+      {
+        "url": "https://verity.gupy.io/job/eyJqb2JJZCI6MTMwMjA5MDUsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar",
+        "company": "Verity",
+        "handle": "@verity",
+        "title": ".NET Backend Developer Pleno",
+        "seniority": "Pleno",
+        "stacks": [
+          "C# / .NET 8",
+          "APIs REST",
+          "Dynatrace / Testes"
+        ],
+        "category": "Java, .NET & Enterprise",
+        "source": "Gupy",
+        "postedAt": "2026-12-11",
+        "isRecognized": false,
+        "score": 41
+      },
+      {
+        "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Brazil-Remote-Work/Junior-Manual-QA-Analyst_R71318-1/apply/autofillWithResume",
+        "company": "Motorola Solutions",
+        "handle": "@motorola-solutions",
+        "title": "Junior Manual QA Analyst",
+        "seniority": "Júnior",
+        "stacks": [
+          "QA Manual",
+          "Linux / Windows",
+          "SQL / Testes"
+        ],
+        "category": "QA, Testes & DevOps",
+        "source": "Portal Direto",
+        "postedAt": "2026-12-11",
+        "isRecognized": true,
+        "score": 50
+      },
+      {
+        "url": "https://softplan.gupy.io/job/eyJqb2JJZCI6MTI5NzIxMTgsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar",
+        "company": "Softplan + Starian",
+        "handle": "@softplan-starian",
+        "title": "Pessoa Administradora de Banco de Dados Pl",
+        "seniority": "Pleno",
+        "stacks": [
+          "Oracle / PostgreSQL",
+          "SQL Server / MySQL",
+          "DBA Produção"
+        ],
+        "category": "Dados, Cloud & IA",
+        "source": "Gupy",
+        "postedAt": "2026-12-04",
+        "isRecognized": false,
+        "score": 39
+      }
+    ],
+    "slidesPairs": [
+      {
+        "eyebrow": "// trilha_01 · vagas verificadas",
+        "heading": "Full Stack & Dados em USD",
+        "jobs": [
+          {
+            "url": "https://programathor.com.br/jobs/33936-full-stack-developer-angular-sql-server-azure-usd-based-pay",
+            "company": "Strider",
+            "handle": "@strider",
+            "title": "Full-stack Developer Angular + SQL Server + Azure",
+            "seniority": "Sênior",
+            "stacks": [
+              "Angular",
+              "C# / ASP.NET",
+              "Azure · USD"
+            ],
+            "category": "Full Stack & Produto",
+            "source": "ProgramaThor",
+            "postedAt": "2026-11-25",
+            "isRecognized": false,
+            "score": 48
+          },
+          {
+            "url": "https://job-boards.greenhouse.io/sezzle/jobs/8061234003",
+            "company": "Sezzle",
+            "handle": "@sezzle",
+            "title": "Data Engineer II, Credit Reporting",
+            "seniority": "Pleno",
+            "stacks": [
+              "Python / SQL",
+              "Data Pipelines",
+              "USD $2.8k-$4.5k"
+            ],
+            "category": "Dados, Cloud & IA",
+            "source": "Greenhouse",
+            "postedAt": "2026-12-10",
+            "isRecognized": false,
+            "score": 46
+          }
+        ]
+      },
+      {
+        "eyebrow": "// trilha_02 · vagas verificadas",
+        "heading": "Mobile & Apps",
+        "jobs": [
+          {
+            "url": "https://jobs.gem.com/felix/am9icG9zdDoRrZYRVifkPE94UidNoElU",
+            "company": "Félix",
+            "handle": "@felix",
+            "title": "Engineering Manager (Mobile App)",
+            "seniority": "Sênior",
+            "stacks": [
+              "React Native",
+              "iOS / Android",
+              "Fintech Series C"
+            ],
+            "category": "Mobile & Apps",
+            "source": "Portal Direto",
+            "postedAt": "2026-12-11",
+            "isRecognized": false,
+            "score": 44
+          },
+          {
+            "url": "https://peers.inhire.app/peers-solutions/vagas/b6ac3d0d-e586-4aac-8a79-98e81e886afc/pool-de-talentos-desenvolvedor-net-e-flutter",
+            "company": "Peers Solutions",
+            "handle": "@peers-solutions",
+            "title": "Analista de Sistemas Pleno (.NET e Flutter)",
+            "seniority": "Pleno",
+            "stacks": [
+              ".NET Core",
+              "Flutter",
+              "SQL Server / REST"
+            ],
+            "category": "Mobile & Apps",
+            "source": "InHire",
+            "postedAt": "2026-12-08",
+            "isRecognized": false,
+            "score": 42
+          }
+        ]
+      },
+      {
+        "eyebrow": "// trilha_03 · vagas verificadas",
+        "heading": "IA Aplicada & .NET",
+        "jobs": [
+          {
+            "url": "https://projectivaholding.inhire.app/vagas/36178df1-5aa5-4d5a-a033-bba1bcc313db/desenvolvedora-de-software-pleno-integracoes-e-ia",
+            "company": "Projectiva Holding",
+            "handle": "@projectiva-holding",
+            "title": "Dev de Software Pleno · Integrações e IA",
+            "seniority": "Pleno",
+            "stacks": [
+              "Python / FastAPI",
+              "Agentes de IA",
+              "PostgreSQL / Docker"
+            ],
+            "category": "Dados, Cloud & IA",
+            "source": "InHire",
+            "postedAt": "2026-12-11",
+            "isRecognized": false,
+            "score": 43
+          },
+          {
+            "url": "https://verity.gupy.io/job/eyJqb2JJZCI6MTMwMjA5MDUsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar",
+            "company": "Verity",
+            "handle": "@verity",
+            "title": ".NET Backend Developer Pleno",
+            "seniority": "Pleno",
+            "stacks": [
+              "C# / .NET 8",
+              "APIs REST",
+              "Dynatrace / Testes"
+            ],
+            "category": "Java, .NET & Enterprise",
+            "source": "Gupy",
+            "postedAt": "2026-12-11",
+            "isRecognized": false,
+            "score": 41
+          }
+        ]
+      },
+      {
+        "eyebrow": "// trilha_04 · vagas verificadas",
+        "heading": "QA Júnior & Banco de Dados",
+        "jobs": [
+          {
+            "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Brazil-Remote-Work/Junior-Manual-QA-Analyst_R71318-1/apply/autofillWithResume",
+            "company": "Motorola Solutions",
+            "handle": "@motorola-solutions",
+            "title": "Junior Manual QA Analyst",
+            "seniority": "Júnior",
+            "stacks": [
+              "QA Manual",
+              "Linux / Windows",
+              "SQL / Testes"
+            ],
+            "category": "QA, Testes & DevOps",
+            "source": "Portal Direto",
+            "postedAt": "2026-12-11",
+            "isRecognized": true,
+            "score": 50
+          },
+          {
+            "url": "https://softplan.gupy.io/job/eyJqb2JJZCI6MTI5NzIxMTgsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar",
+            "company": "Softplan + Starian",
+            "handle": "@softplan-starian",
+            "title": "Pessoa Administradora de Banco de Dados Pl",
+            "seniority": "Pleno",
+            "stacks": [
+              "Oracle / PostgreSQL",
+              "SQL Server / MySQL",
+              "DBA Produção"
+            ],
+            "category": "Dados, Cloud & IA",
+            "source": "Gupy",
+            "postedAt": "2026-12-04",
+            "isRecognized": false,
+            "score": 39
+          }
+        ]
+      }
+    ],
+    "caption": "Motorola Solutions, Strider, Sezzle e Félix puxam a lista das 8 vagas 100% remotas que separei hoje no Brasil.\n\nEu abri cada link oficial antes de fechar a edição. Nessa triagem ficaram de fora vagas já encerradas no portal, uma posição que pedia presencial para quem mora na região de Campinas e anúncios marcados como remotos que cobravam modelo híbrido em São Paulo, Recife e São José dos Campos.\n\nA lista de hoje (13.dez) vai do Júnior ao Sênior e traz duas posições pagando em dólar:\n1. Strider: Full-stack Developer Angular + SQL Server + Azure (Sênior, USD)\n2. Sezzle: Data Engineer II, Credit Reporting (Pleno, USD 2.8k a 4.5k/mês)\n3. Félix: Engineering Manager Mobile App (Sênior, React Native / Fintech)\n4. Peers Solutions: Analista de Sistemas Pleno (.NET Core e Flutter)\n5. Projectiva Holding: Dev de Software Pleno, Integrações e IA (Python / FastAPI)\n6. Verity: .NET Backend Developer Pleno (C# / .NET 8 / APIs)\n7. Motorola Solutions: Junior Manual QA Analyst (Júnior, Linux / SQL)\n8. Softplan + Starian: Pessoa Administradora de Banco de Dados Pleno (Oracle / PostgreSQL)\n\nQuer receber os links oficiais na sua DM? Comente REMOTO aqui embaixo que eu te envio, ou acesse agora pelo link fixo na bio @devremoto.br. Tá no celular? Salva na bandeirinha pra aplicar depois com calma no computador.\n\nMe conta nos comentários: qual stack ou nível (Júnior, Pleno ou Sênior) você quer ver na próxima curadoria?\n\n#vagasremotas #vagastech #homeofficebrasil"
+  },
+  {
     "date": "2026-12-11",
     "generatedAt": "2026-12-11T14:04:00.000Z",
     "dateLabel": "11.dez",
