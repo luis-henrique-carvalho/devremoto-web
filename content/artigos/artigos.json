@@ -1,5 +1,23 @@
 [
   {
+    "slug": "idroid-ios-android",
+    "title": "iDroid: A Ferramenta Open-Source que Transforma o Dia a Dia Dev",
+    "description": "Executa iOS direto na CPU ARM64 do celular Android sem virtualização",
+    "date": "2026-12-15",
+    "category": "DevTools & Ferramentas",
+    "tags": [
+      "DevTools",
+      "OpenSource",
+      "Produtividade",
+      "Tecnologia"
+    ],
+    "author": "Luis Carvalho",
+    "readTime": "4 min de leitura",
+    "githubRepo": "tiann/iDroid",
+    "stars": "7.8k",
+    "content": "No ecossistema de tecnologia moderno, ferramentas de código aberto e soluções comunitárias têm substituído softwares comerciais caros com vantagens claras: transparência, velocidade e privacidade.\n\nO **iDroid** é um excelente exemplo dessa transformação.\n\n---\n\n### Principais Recursos e Benefícios\n\n* **01**: Roda o iOS sem modificar dentro de um app Android comum\n* **02**: Sem root, sem desbloquear bootloader e sem emular CPU\n* **03**: Programa ikernel assume o lugar do kernel XNU da Apple\n* **04**: Baixa o firmware oficial direto dos servidores da Apple\n\n---\n\n### Como Começar\n\nPara explorar e testar o projeto no seu ambiente:\n\n```bash\n# Acesse o repositório oficial no GitHub\ngit clone https://github.com/tiann/iDroid.git\ncd $(basename \"tiann/iDroid\")\n```\n\n---\n\n### Veredito DevRemoto\n\nMais uma solução essencial mapeada pelo radar do DevRemoto para quem busca produtividade, autonomia e ferramentas profissionais gratuitas."
+  },
+  {
     "slug": "openidea-rust-ide",
     "title": "OpenIDEA: A Ferramenta Open-Source que Transforma o Dia a Dia Dev",
     "description": "Atalhos familiares, Git, debugger, banco de dados e cliente HTTP em app nativo",
