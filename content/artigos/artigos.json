@@ -1,5 +1,23 @@
 [
   {
+    "slug": "files-windows-explorer",
+    "title": "Files App: A Ferramenta Open-Source que Transforma o Dia a Dia Dev",
+    "description": "Abas modernas, tela dividida, etiquetas coloridas e prévia rápida com espaço",
+    "date": "2026-12-16",
+    "category": "DevTools & Ferramentas",
+    "tags": [
+      "DevTools",
+      "OpenSource",
+      "Produtividade",
+      "Tecnologia"
+    ],
+    "author": "Luis Carvalho",
+    "readTime": "4 min de leitura",
+    "githubRepo": "files-community/Files",
+    "stars": "47.3k",
+    "content": "No ecossistema de tecnologia moderno, ferramentas de código aberto e soluções comunitárias têm substituído softwares comerciais caros com vantagens claras: transparência, velocidade e privacidade.\n\nO **Files App** é um excelente exemplo dessa transformação.\n\n---\n\n### Principais Recursos e Benefícios\n\n* **01**: 🗂️ Navegue em abas e divida a tela em dois painéis para mover arquivos fácil\n* **02**: 👀 Aperte espaço para abrir prévia de fotos, vídeos e PDFs sem abrir outros apps\n* **03**: 🏷️ Coloque etiquetas coloridas e conecte pastas na nuvem num só lugar\n\n---\n\n### Como Começar\n\nPara explorar e testar o projeto no seu ambiente:\n\n```bash\n# Acesse o repositório oficial no GitHub\ngit clone https://github.com/files-community/Files.git\ncd $(basename \"files-community/Files\")\n```\n\n---\n\n### Veredito DevRemoto\n\nMais uma solução essencial mapeada pelo radar do DevRemoto para quem busca produtividade, autonomia e ferramentas profissionais gratuitas."
+  },
+  {
     "slug": "anythingllm-private-docs",
     "title": "AnythingLLM: A Ferramenta Open-Source que Transforma o Dia a Dia Dev",
     "description": "Jogue PDFs, planilhas e textos no app e tire dúvidas em segundos sem nuvem",
