@@ -1,0 +1,319 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T14:05:00.000Z",
+  "dateLabel": "15.dez",
+  "count": 8,
+  "hook": {
+    "angle": "multi-stack",
+    "headline": "Radar Dev de hoje: 8 vagas 100% home office abertas agora.",
+    "lead": "De .NET, Java e Node.js a React Native, DevOps e Dados. Conferimos cada link oficial para barrar híbrido disfarçado."
+  },
+  "uniqueStacks": [
+    "Kotlin / Node",
+    ".NET / React",
+    "Kubernetes",
+    "Python / Dados"
+  ],
+  "senioritySummary": "Pleno → Especialista",
+  "jobs": [
+    {
+      "url": "https://grupoboticario.gupy.io/job/eyJqb2JJZCI6MTMwMzA1NTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "company": "Grupo Boticário",
+      "handle": "@grupo-boticario",
+      "title": "Pessoa Desenvolvedora Especialista I (Kotlin/Node.js + React)",
+      "seniority": "Especialista",
+      "stacks": [
+        "Kotlin",
+        "Node.js",
+        "React"
+      ],
+      "category": "Mobile & Apps",
+      "source": "Gupy",
+      "postedAt": "2026-12-14",
+      "isRecognized": true,
+      "score": 47.42
+    },
+    {
+      "url": "https://spread.gupy.io/job/eyJqb2JJZCI6MTMwMDk2OTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "company": "Spread Tecnologia",
+      "handle": "@spread-tecnologia",
+      "title": "Desenvolvedor React Native Sênior",
+      "seniority": "Sênior",
+      "stacks": [
+        "React Native",
+        "JavaScript",
+        "CI/CD"
+      ],
+      "category": "Mobile & Apps",
+      "source": "Gupy",
+      "postedAt": "2026-12-09",
+      "isRecognized": false,
+      "score": 17.42
+    },
+    {
+      "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwMDg3OTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "company": "FCamara",
+      "handle": "@fcamara",
+      "title": "Desenvolvedor Fullstack .NET - Pleno",
+      "seniority": "Pleno",
+      "stacks": [
+        "C# / .NET",
+        "Next.js",
+        "AWS"
+      ],
+      "category": "Java, .NET & Enterprise",
+      "source": "Gupy",
+      "postedAt": "2026-12-10",
+      "isRecognized": true,
+      "score": 55.42
+    },
+    {
+      "url": "https://deliverit.gupy.io/job/eyJqb2JJZCI6MTMwMjk2NTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "company": "Deliver IT",
+      "handle": "@deliver-it",
+      "title": "Desenvolvedor Backend Pleno (Node.js / Java / Python)",
+      "seniority": "Pleno",
+      "stacks": [
+        "Node.js / Java",
+        "Python",
+        "Kafka / AWS"
+      ],
+      "category": "Back-End & Engenharia",
+      "source": "Gupy",
+      "postedAt": "2026-12-14",
+      "isRecognized": false,
+      "score": 34.42
+    },
+    {
+      "url": "https://mazzatech.inhire.app/vagas/eb8d26b5-96e7-4e42-aa7f-6a235c22d568/3808-engenheiroa-de-software-front-end-senior-senior-front-end-software-engineer",
+      "company": "Mazzatech",
+      "handle": "@mazzatech",
+      "title": "Engenheiro(a) de Software Front-End Sênior",
+      "seniority": "Sênior",
+      "stacks": [
+        "React",
+        "TypeScript",
+        "BFF / GraphQL"
+      ],
+      "category": "Front-End & Interfaces",
+      "source": "InHire",
+      "postedAt": "2026-12-14",
+      "isRecognized": false,
+      "score": 22.42
+    },
+    {
+      "url": "https://programathor.com.br/jobs/33990-desenvolvedor-a-full-stack-pleno",
+      "company": "Timofi",
+      "handle": "@timofi",
+      "title": "Desenvolvedor(a) Full Stack Pleno",
+      "seniority": "Pleno",
+      "stacks": [
+        "TypeScript",
+        "Node.js / Next.js",
+        "AWS"
+      ],
+      "category": "Full Stack & Produto",
+      "source": "ProgramaThor",
+      "postedAt": "2026-12-14",
+      "isRecognized": false,
+      "score": 22.42
+    },
+    {
+      "url": "https://vagas.ilegra.com/vacancy/3HA6W",
+      "company": "Ilegra",
+      "handle": "@ilegra",
+      "title": "Pessoa Engenheira de Plataforma Sênior (Platform Engineer)",
+      "seniority": "Sênior",
+      "stacks": [
+        "Kubernetes",
+        "Terraform",
+        "AWS"
+      ],
+      "category": "QA, Testes & DevOps",
+      "source": "Portal Direto",
+      "postedAt": "2026-12-15",
+      "isRecognized": false,
+      "score": 23.42
+    },
+    {
+      "url": "https://zallpy.inhire.app/vagas/11f10a85-c6df-4593-9afa-b29c420ddc14/pessoa-engenheira-de-dados-pl",
+      "company": "Zallpy Digital",
+      "handle": "@zallpy-digital",
+      "title": "Pessoa Engenheira de Dados Pleno",
+      "seniority": "Pleno",
+      "stacks": [
+        "Python",
+        "Databricks / Spark",
+        "Azure"
+      ],
+      "category": "Dados, Cloud & IA",
+      "source": "InHire",
+      "postedAt": "2026-12-04",
+      "isRecognized": false,
+      "score": 24.42
+    }
+  ],
+  "slidesPairs": [
+    {
+      "eyebrow": "// trilha_01 · vagas verificadas",
+      "heading": "Full Stack · Mobile",
+      "jobs": [
+        {
+          "url": "https://grupoboticario.gupy.io/job/eyJqb2JJZCI6MTMwMzA1NTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+          "company": "Grupo Boticário",
+          "handle": "@grupo-boticario",
+          "title": "Pessoa Desenvolvedora Especialista I (Kotlin/Node.js + React)",
+          "seniority": "Especialista",
+          "stacks": [
+            "Kotlin",
+            "Node.js",
+            "React"
+          ],
+          "category": "Mobile & Apps",
+          "source": "Gupy",
+          "postedAt": "2026-12-14",
+          "isRecognized": true,
+          "score": 47.42
+        },
+        {
+          "url": "https://spread.gupy.io/job/eyJqb2JJZCI6MTMwMDk2OTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+          "company": "Spread Tecnologia",
+          "handle": "@spread-tecnologia",
+          "title": "Desenvolvedor React Native Sênior",
+          "seniority": "Sênior",
+          "stacks": [
+            "React Native",
+            "JavaScript",
+            "CI/CD"
+          ],
+          "category": "Mobile & Apps",
+          "source": "Gupy",
+          "postedAt": "2026-12-09",
+          "isRecognized": false,
+          "score": 17.42
+        }
+      ]
+    },
+    {
+      "eyebrow": "// trilha_02 · vagas verificadas",
+      "heading": "Back-End · Enterprise",
+      "jobs": [
+        {
+          "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwMDg3OTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+          "company": "FCamara",
+          "handle": "@fcamara",
+          "title": "Desenvolvedor Fullstack .NET - Pleno",
+          "seniority": "Pleno",
+          "stacks": [
+            "C# / .NET",
+            "Next.js",
+            "AWS"
+          ],
+          "category": "Java, .NET & Enterprise",
+          "source": "Gupy",
+          "postedAt": "2026-12-10",
+          "isRecognized": true,
+          "score": 55.42
+        },
+        {
+          "url": "https://deliverit.gupy.io/job/eyJqb2JJZCI6MTMwMjk2NTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+          "company": "Deliver IT",
+          "handle": "@deliver-it",
+          "title": "Desenvolvedor Backend Pleno (Node.js / Java / Python)",
+          "seniority": "Pleno",
+          "stacks": [
+            "Node.js / Java",
+            "Python",
+            "Kafka / AWS"
+          ],
+          "category": "Back-End & Engenharia",
+          "source": "Gupy",
+          "postedAt": "2026-12-14",
+          "isRecognized": false,
+          "score": 34.42
+        }
+      ]
+    },
+    {
+      "eyebrow": "// trilha_03 · vagas verificadas",
+      "heading": "Front-End · Produto",
+      "jobs": [
+        {
+          "url": "https://mazzatech.inhire.app/vagas/eb8d26b5-96e7-4e42-aa7f-6a235c22d568/3808-engenheiroa-de-software-front-end-senior-senior-front-end-software-engineer",
+          "company": "Mazzatech",
+          "handle": "@mazzatech",
+          "title": "Engenheiro(a) de Software Front-End Sênior",
+          "seniority": "Sênior",
+          "stacks": [
+            "React",
+            "TypeScript",
+            "BFF / GraphQL"
+          ],
+          "category": "Front-End & Interfaces",
+          "source": "InHire",
+          "postedAt": "2026-12-14",
+          "isRecognized": false,
+          "score": 22.42
+        },
+        {
+          "url": "https://programathor.com.br/jobs/33990-desenvolvedor-a-full-stack-pleno",
+          "company": "Timofi",
+          "handle": "@timofi",
+          "title": "Desenvolvedor(a) Full Stack Pleno",
+          "seniority": "Pleno",
+          "stacks": [
+            "TypeScript",
+            "Node.js / Next.js",
+            "AWS"
+          ],
+          "category": "Full Stack & Produto",
+          "source": "ProgramaThor",
+          "postedAt": "2026-12-14",
+          "isRecognized": false,
+          "score": 22.42
+        }
+      ]
+    },
+    {
+      "eyebrow": "// trilha_04 · vagas verificadas",
+      "heading": "Plataforma · Dados",
+      "jobs": [
+        {
+          "url": "https://vagas.ilegra.com/vacancy/3HA6W",
+          "company": "Ilegra",
+          "handle": "@ilegra",
+          "title": "Pessoa Engenheira de Plataforma Sênior (Platform Engineer)",
+          "seniority": "Sênior",
+          "stacks": [
+            "Kubernetes",
+            "Terraform",
+            "AWS"
+          ],
+          "category": "QA, Testes & DevOps",
+          "source": "Portal Direto",
+          "postedAt": "2026-12-15",
+          "isRecognized": false,
+          "score": 23.42
+        },
+        {
+          "url": "https://zallpy.inhire.app/vagas/11f10a85-c6df-4593-9afa-b29c420ddc14/pessoa-engenheira-de-dados-pl",
+          "company": "Zallpy Digital",
+          "handle": "@zallpy-digital",
+          "title": "Pessoa Engenheira de Dados Pleno",
+          "seniority": "Pleno",
+          "stacks": [
+            "Python",
+            "Databricks / Spark",
+            "Azure"
+          ],
+          "category": "Dados, Cloud & IA",
+          "source": "InHire",
+          "postedAt": "2026-12-04",
+          "isRecognized": false,
+          "score": 24.42
+        }
+      ]
+    }
+  ],
+  "caption": "Grupo Boticário, FCamara, Deliver IT, Ilegra e outras 4 empresas estão com vagas 100% remotas abertas hoje no Brasil.\n\nAbri página por página antes de fechar esta edição para cortar links fora do ar e vagas marcadas como remotas que escondiam presencial no texto.\n\nDestaques de hoje (15.dez):\n- Grupo Boticário: Especialista I (Kotlin, Node.js e React)\n- Spread Tecnologia: Desenvolvedor React Native Sênior com JavaScript e CI/CD\n- FCamara: Desenvolvedor Fullstack .NET Pleno atuando também com Next.js e AWS\n- Deliver IT: Backend Pleno (Node.js, Java, Python e Kafka)\n- Mazzatech: Engenheiro(a) Front-End Sênior com React, TypeScript, BFF e GraphQL\n- Timofi: Full Stack Pleno (TypeScript, Node.js, Next.js)\n- Ilegra: Engenheiro(a) de Plataforma Sênior para infraestrutura em Kubernetes, Terraform e AWS\n- Zallpy Digital: Engenheiro(a) de Dados Pleno (Python, Databricks, Spark e Azure)\n\nComo pegar os links oficiais:\nComente REMOTO aqui embaixo para receber a lista clicável na DM, ou acesse direto pelo link fixo na bio @devremoto.br. Vendo pelo celular? Salve na bandeirinha para abrir os links com calma no PC.\n\nQual stack você quer ver amanhã no radar? Deixa nos comentários.\n\n#vagasremotas #vagastech #homeofficebrasil"
+}
