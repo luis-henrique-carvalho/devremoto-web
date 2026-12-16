@@ -1,5 +1,23 @@
 [
   {
+    "slug": "cleanyourtv-android-tv",
+    "title": "CleanYourTV: A Ferramenta Open-Source que Transforma o Dia a Dia Dev",
+    "description": "Remove aplicativos pesados e anúncios da Smart TV pelo Wi-Fi sem perder nada",
+    "date": "2026-12-17",
+    "category": "DevTools & Ferramentas",
+    "tags": [
+      "DevTools",
+      "OpenSource",
+      "Produtividade",
+      "Tecnologia"
+    ],
+    "author": "Luis Carvalho",
+    "readTime": "4 min de leitura",
+    "githubRepo": "Gathin23/cleanyourtv",
+    "stars": "64.9k",
+    "content": "No ecossistema de tecnologia moderno, ferramentas de código aberto e soluções comunitárias têm substituído softwares comerciais caros com vantagens claras: transparência, velocidade e privacidade.\n\nO **CleanYourTV** é um excelente exemplo dessa transformação.\n\n---\n\n### Principais Recursos e Benefícios\n\n* **01**: 📺 Tira os banners de propaganda e recomendações pesadas da tela inicial\n* **02**: ⚡ Deixa a navegação muito mais rápida na hora de abrir filmes e séries\n* **03**: 🔄 Funciona sem cabos pelo Wi-Fi e você desfaz tudo com um clique\n\n---\n\n### Como Começar\n\nPara explorar e testar o projeto no seu ambiente:\n\n```bash\n# Acesse o repositório oficial no GitHub\ngit clone https://github.com/Gathin23/cleanyourtv.git\ncd $(basename \"Gathin23/cleanyourtv\")\n```\n\n---\n\n### Veredito DevRemoto\n\nMais uma solução essencial mapeada pelo radar do DevRemoto para quem busca produtividade, autonomia e ferramentas profissionais gratuitas."
+  },
+  {
     "slug": "open-webui-local-ai",
     "title": "Open WebUI: A Ferramenta Open-Source que Transforma o Dia a Dia Dev",
     "description": "Converse com vários modelos de IA gratuitos, leia PDFs e pesquise no navegador",
