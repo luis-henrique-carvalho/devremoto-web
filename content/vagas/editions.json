@@ -1,5 +1,324 @@
 [
   {
+    "date": "2026-12-16",
+    "generatedAt": "2026-12-16T14:04:00.000Z",
+    "dateLabel": "16.dez",
+    "count": 8,
+    "hook": {
+      "angle": "brand-anchor",
+      "headline": "Petlove, V.tal, FCamara e +5 techs com vagas 100% remotas hoje.",
+      "lead": "Conferimos cada link oficial antes de fechar esta edição para cortar vagas encerradas e híbrido disfarçado."
+    },
+    "uniqueStacks": [
+      "Go",
+      "Ruby / Java",
+      "React / TS",
+      "Python / AWS"
+    ],
+    "senioritySummary": "Pleno → Especialista",
+    "jobs": [
+      {
+        "url": "https://petlove.jobs.recrut.ai/job/AYND0M",
+        "company": "Petlove",
+        "handle": "@petlove",
+        "title": "Especialista Backend Go",
+        "seniority": "Especialista",
+        "stacks": [
+          "Golang",
+          "Sistemas Distribuídos",
+          "Fintech / Pix"
+        ],
+        "category": "Back-End & Engenharia",
+        "source": "Portal Direto",
+        "postedAt": "2026-12-15",
+        "isRecognized": true,
+        "score": 52
+      },
+      {
+        "url": "https://vtal.gupy.io/job/eyJqb2JJZCI6MTMwMzEyMTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+        "company": "V.tal",
+        "handle": "@v-tal",
+        "title": "Desenvolvedor - Sênior",
+        "seniority": "Sênior",
+        "stacks": [
+          "Node.js / TS",
+          "React / Vue",
+          "CI/CD"
+        ],
+        "category": "Back-End & Engenharia",
+        "source": "Gupy",
+        "postedAt": "2026-12-15",
+        "isRecognized": true,
+        "score": 47.42
+      },
+      {
+        "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwMjk0ODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+        "company": "FCamara",
+        "handle": "@fcamara",
+        "title": "Pessoa Desenvolvedora Ruby on Rails - Especialista",
+        "seniority": "Especialista",
+        "stacks": [
+          "Ruby on Rails",
+          "PostgreSQL",
+          "AWS"
+        ],
+        "category": "Back-End & Engenharia",
+        "source": "Gupy",
+        "postedAt": "2026-12-14",
+        "isRecognized": true,
+        "score": 46.42
+      },
+      {
+        "url": "https://vagasstefanini.gupy.io/job/eyJqb2JJZCI6MTMwMTQ3ODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+        "company": "Stefanini",
+        "handle": "@stefanini",
+        "title": "Desenvolvedor Java Angular Bilíngue Pleno",
+        "seniority": "Pleno",
+        "stacks": [
+          "Java",
+          "Angular",
+          "Agentic AI"
+        ],
+        "category": "Java, .NET & Enterprise",
+        "source": "Gupy",
+        "postedAt": "2026-12-14",
+        "isRecognized": true,
+        "score": 45.42
+      },
+      {
+        "url": "https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwMTc2NDUsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar",
+        "company": "AI/R Company",
+        "handle": "@air-company",
+        "title": "Data Engineer - Mid-Level",
+        "seniority": "Pleno",
+        "stacks": [
+          "Python / PySpark",
+          "Databricks",
+          "Azure"
+        ],
+        "category": "Dados, Cloud & IA",
+        "source": "Gupy",
+        "postedAt": "2026-12-11",
+        "isRecognized": false,
+        "score": 30.42
+      },
+      {
+        "url": "https://softexpert.gupy.io/job/eyJqb2JJZCI6MTMwMzAzOTMsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar",
+        "company": "SoftExpert",
+        "handle": "@softexpert",
+        "title": "Engenheiro(a) de Confiabilidade de Dados (DBRE III)",
+        "seniority": "Sênior",
+        "stacks": [
+          "PostgreSQL",
+          "AWS Aurora",
+          "Python / Go"
+        ],
+        "category": "Dados, Cloud & IA",
+        "source": "Gupy",
+        "postedAt": "2026-12-15",
+        "isRecognized": true,
+        "score": 45
+      },
+      {
+        "url": "https://programathor.com.br/jobs/33989-desenvolvedor-a-front-end-senior",
+        "company": "Timofi",
+        "handle": "@timofi",
+        "title": "Desenvolvedor(a) Front-End Sênior",
+        "seniority": "Pleno / Sênior",
+        "stacks": [
+          "ReactJS",
+          "TypeScript",
+          "JavaScript"
+        ],
+        "category": "Front-End & Interfaces",
+        "source": "ProgramaThor",
+        "postedAt": "2026-12-14",
+        "isRecognized": false,
+        "score": 21.42
+      },
+      {
+        "url": "https://programathor.com.br/jobs/33953-desenvolvedor-a-android-kotlin-node-js-pleno",
+        "company": "RT Intelligence",
+        "handle": "@rt-intelligence",
+        "title": "Desenvolvedor(a) Android Kotlin + Node.js Pleno",
+        "seniority": "Pleno",
+        "stacks": [
+          "Kotlin / Android",
+          "Node.js",
+          "RESTful"
+        ],
+        "category": "Mobile & Apps",
+        "source": "ProgramaThor",
+        "postedAt": "2026-12-04",
+        "isRecognized": false,
+        "score": 20
+      }
+    ],
+    "slidesPairs": [
+      {
+        "eyebrow": "// trilha_01 · vagas verificadas",
+        "heading": "Back-End · Engenharia",
+        "jobs": [
+          {
+            "url": "https://petlove.jobs.recrut.ai/job/AYND0M",
+            "company": "Petlove",
+            "handle": "@petlove",
+            "title": "Especialista Backend Go",
+            "seniority": "Especialista",
+            "stacks": [
+              "Golang",
+              "Sistemas Distribuídos",
+              "Fintech / Pix"
+            ],
+            "category": "Back-End & Engenharia",
+            "source": "Portal Direto",
+            "postedAt": "2026-12-15",
+            "isRecognized": true,
+            "score": 52
+          },
+          {
+            "url": "https://vtal.gupy.io/job/eyJqb2JJZCI6MTMwMzEyMTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+            "company": "V.tal",
+            "handle": "@v-tal",
+            "title": "Desenvolvedor - Sênior",
+            "seniority": "Sênior",
+            "stacks": [
+              "Node.js / TS",
+              "React / Vue",
+              "CI/CD"
+            ],
+            "category": "Back-End & Engenharia",
+            "source": "Gupy",
+            "postedAt": "2026-12-15",
+            "isRecognized": true,
+            "score": 47.42
+          }
+        ]
+      },
+      {
+        "eyebrow": "// trilha_02 · vagas verificadas",
+        "heading": "Ruby · Java / Angular",
+        "jobs": [
+          {
+            "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwMjk0ODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+            "company": "FCamara",
+            "handle": "@fcamara",
+            "title": "Pessoa Desenvolvedora Ruby on Rails - Especialista",
+            "seniority": "Especialista",
+            "stacks": [
+              "Ruby on Rails",
+              "PostgreSQL",
+              "AWS"
+            ],
+            "category": "Back-End & Engenharia",
+            "source": "Gupy",
+            "postedAt": "2026-12-14",
+            "isRecognized": true,
+            "score": 46.42
+          },
+          {
+            "url": "https://vagasstefanini.gupy.io/job/eyJqb2JJZCI6MTMwMTQ3ODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+            "company": "Stefanini",
+            "handle": "@stefanini",
+            "title": "Desenvolvedor Java Angular Bilíngue Pleno",
+            "seniority": "Pleno",
+            "stacks": [
+              "Java",
+              "Angular",
+              "Agentic AI"
+            ],
+            "category": "Java, .NET & Enterprise",
+            "source": "Gupy",
+            "postedAt": "2026-12-14",
+            "isRecognized": true,
+            "score": 45.42
+          }
+        ]
+      },
+      {
+        "eyebrow": "// trilha_03 · vagas verificadas",
+        "heading": "Dados · Confiabilidade",
+        "jobs": [
+          {
+            "url": "https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwMTc2NDUsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar",
+            "company": "AI/R Company",
+            "handle": "@air-company",
+            "title": "Data Engineer - Mid-Level",
+            "seniority": "Pleno",
+            "stacks": [
+              "Python / PySpark",
+              "Databricks",
+              "Azure"
+            ],
+            "category": "Dados, Cloud & IA",
+            "source": "Gupy",
+            "postedAt": "2026-12-11",
+            "isRecognized": false,
+            "score": 30.42
+          },
+          {
+            "url": "https://softexpert.gupy.io/job/eyJqb2JJZCI6MTMwMzAzOTMsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar",
+            "company": "SoftExpert",
+            "handle": "@softexpert",
+            "title": "Engenheiro(a) de Confiabilidade de Dados (DBRE III)",
+            "seniority": "Sênior",
+            "stacks": [
+              "PostgreSQL",
+              "AWS Aurora",
+              "Python / Go"
+            ],
+            "category": "Dados, Cloud & IA",
+            "source": "Gupy",
+            "postedAt": "2026-12-15",
+            "isRecognized": true,
+            "score": 45
+          }
+        ]
+      },
+      {
+        "eyebrow": "// trilha_04 · vagas verificadas",
+        "heading": "Front-End · Mobile",
+        "jobs": [
+          {
+            "url": "https://programathor.com.br/jobs/33989-desenvolvedor-a-front-end-senior",
+            "company": "Timofi",
+            "handle": "@timofi",
+            "title": "Desenvolvedor(a) Front-End Sênior",
+            "seniority": "Pleno / Sênior",
+            "stacks": [
+              "ReactJS",
+              "TypeScript",
+              "JavaScript"
+            ],
+            "category": "Front-End & Interfaces",
+            "source": "ProgramaThor",
+            "postedAt": "2026-12-14",
+            "isRecognized": false,
+            "score": 21.42
+          },
+          {
+            "url": "https://programathor.com.br/jobs/33953-desenvolvedor-a-android-kotlin-node-js-pleno",
+            "company": "RT Intelligence",
+            "handle": "@rt-intelligence",
+            "title": "Desenvolvedor(a) Android Kotlin + Node.js Pleno",
+            "seniority": "Pleno",
+            "stacks": [
+              "Kotlin / Android",
+              "Node.js",
+              "RESTful"
+            ],
+            "category": "Mobile & Apps",
+            "source": "ProgramaThor",
+            "postedAt": "2026-12-04",
+            "isRecognized": false,
+            "score": 20
+          }
+        ]
+      }
+    ],
+    "caption": "Petlove, V.tal, FCamara, Stefanini e outras 4 empresas estão com vagas 100% remotas abertas hoje no Brasil.\n\nAbri cada página oficial antes de fechar esta edição para cortar links fora do ar e vagas marcadas como remotas que escondiam presencial na descrição.\n\nDestaques de hoje (16.dez):\n- Petlove: Especialista Backend Go (Sistemas Distribuídos, Fintech e Pix)\n- V.tal: Desenvolvedor Sênior (Node.js, TypeScript, React e Vue)\n- FCamara: Pessoa Desenvolvedora Ruby on Rails Especialista (PostgreSQL e AWS)\n- Stefanini: Desenvolvedor Java e Angular Bilíngue Pleno (Agentic AI)\n- AI/R Company: Data Engineer Pleno (Python, PySpark, Databricks e Azure)\n- SoftExpert: Engenheiro(a) de Confiabilidade de Dados DBRE III (PostgreSQL, AWS Aurora e Go)\n- Timofi: Desenvolvedor(a) Front-End Sênior (ReactJS e TypeScript)\n- RT Intelligence: Desenvolvedor(a) Android Kotlin e Node.js Pleno (RESTful)\n\nComo acessar os links oficiais:\nComente REMOTO aqui embaixo para receber a lista clicável na DM, ou abra direto pelo link fixo na bio @devremoto.br. Vendo pelo celular? Salve o post na bandeirinha para aplicar com calma depois no computador.\n\nQual stack você quer ver amanhã no radar? Conta aqui nos comentários.\n\n#vagasremotas #vagastech #homeofficebrasil #devremoto"
+  },
+  {
     "date": "2026-12-15",
     "generatedAt": "2026-12-15T14:05:00.000Z",
     "dateLabel": "15.dez",
