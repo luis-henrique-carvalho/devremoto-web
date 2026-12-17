@@ -1,5 +1,324 @@
 [
   {
+    "date": "2026-12-17",
+    "generatedAt": "2026-12-17T14:02:00.000Z",
+    "dateLabel": "17.dez",
+    "count": 8,
+    "hook": {
+      "angle": "anti-hibrido",
+      "headline": "8 empresas contratando 100% remoto hoje no Brasil.",
+      "lead": "Zero híbrido 3x na semana. Conferimos cada link oficial hoje para garantir trabalho de casa em qualquer estado."
+    },
+    "uniqueStacks": [
+      "Java / Kotlin",
+      "React / Node",
+      "Go / Angular",
+      "Python / SQL"
+    ],
+    "senioritySummary": "Pleno → Especialista",
+    "jobs": [
+      {
+        "url": "https://grupoboticario.gupy.io/job/eyJqb2JJZCI6MTMwMDUyMDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+        "company": "Grupo Boticário",
+        "handle": "@grupo-boticario",
+        "title": "Backend Java/Kotlin Especialista II (E-commerce)",
+        "seniority": "Especialista",
+        "stacks": [
+          "Java",
+          "Kotlin",
+          "Spring Boot"
+        ],
+        "category": "Back-End & Engenharia",
+        "source": "Gupy",
+        "postedAt": "2026-12-15",
+        "isRecognized": true,
+        "score": 48.5
+      },
+      {
+        "url": "https://girotech.gupy.io/job/eyJqb2JJZCI6MTI4MDMzMjMsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar",
+        "company": "Giro.Tech",
+        "handle": "@giro-tech",
+        "title": "Desenvolvedor Backend Pleno (PJ R$ 5.198 + Caju)",
+        "seniority": "Pleno",
+        "stacks": [
+          "Java",
+          "Spring Boot",
+          "SQL"
+        ],
+        "category": "Back-End & Engenharia",
+        "source": "Gupy",
+        "postedAt": "2026-11-07",
+        "isRecognized": false,
+        "score": 38
+      },
+      {
+        "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwMzA5MjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+        "company": "FCamara",
+        "handle": "@fcamara",
+        "title": "Desenvolvedor Full Stack Java/React",
+        "seniority": "Sênior",
+        "stacks": [
+          "Java",
+          "React",
+          "Azure"
+        ],
+        "category": "Full Stack & Produto",
+        "source": "Gupy",
+        "postedAt": "2026-12-14",
+        "isRecognized": true,
+        "score": 45.42
+      },
+      {
+        "url": "https://akross.gupy.io/job/eyJqb2JJZCI6MTI5OTU2NDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+        "company": "Akross",
+        "handle": "@akross",
+        "title": "Desenvolvedor(a) Fullstack Pleno (React / Node.js)",
+        "seniority": "Pleno",
+        "stacks": [
+          "React",
+          "Node.js",
+          "NestJS"
+        ],
+        "category": "Full Stack & Produto",
+        "source": "Gupy",
+        "postedAt": "2026-12-15",
+        "isRecognized": false,
+        "score": 34.42
+      },
+      {
+        "url": "https://programathor.com.br/jobs/33991-desenvolvedor-a-full-stack-senior-go-angular",
+        "company": "PureCode IT",
+        "handle": "@purecode-it",
+        "title": "Desenvolvedor(a) Full Stack Sênior (Go + Angular)",
+        "seniority": "Sênior",
+        "stacks": [
+          "Golang",
+          "Angular",
+          "Docker"
+        ],
+        "category": "Full Stack & Produto",
+        "source": "ProgramaThor",
+        "postedAt": "2026-12-16",
+        "isRecognized": false,
+        "score": 31.42
+      },
+      {
+        "url": "https://spread.gupy.io/job/eyJqb2JJZCI6MTMwMDk3MDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+        "company": "Spread Tecnologia",
+        "handle": "@spread-tecnologia",
+        "title": "Desenvolvedor React Native Sênior",
+        "seniority": "Sênior",
+        "stacks": [
+          "React Native",
+          "Android SDK",
+          "RESTful"
+        ],
+        "category": "Mobile & Apps",
+        "source": "Gupy",
+        "postedAt": "2026-12-09",
+        "isRecognized": false,
+        "score": 28.42
+      },
+      {
+        "url": "https://vempraquod.gupy.io/job/eyJqb2JJZCI6MTI4NjUwMTAsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar",
+        "company": "Quod",
+        "handle": "@quod",
+        "title": "Analista de Dados Pleno",
+        "seniority": "Pleno",
+        "stacks": [
+          "SQL",
+          "Python",
+          "ETL / Datalake"
+        ],
+        "category": "Dados, Cloud & IA",
+        "source": "Gupy",
+        "postedAt": "2026-12-04",
+        "isRecognized": false,
+        "score": 26.42
+      },
+      {
+        "url": "https://zallpy.inhire.app/vagas/3c1cbb0c-90e7-4446-9471-266165688d7b/analista-de-dados-pl",
+        "company": "Zallpy Digital",
+        "handle": "@zallpy-digital",
+        "title": "Analista de Dados Pleno",
+        "seniority": "Pleno",
+        "stacks": [
+          "SQL",
+          "Python / Pandas",
+          "Power BI"
+        ],
+        "category": "Dados, Cloud & IA",
+        "source": "InHire",
+        "postedAt": "2026-12-04",
+        "isRecognized": false,
+        "score": 25.42
+      }
+    ],
+    "slidesPairs": [
+      {
+        "eyebrow": "// trilha_01 · vagas verificadas",
+        "heading": "Back-End · Java & Kotlin",
+        "jobs": [
+          {
+            "url": "https://grupoboticario.gupy.io/job/eyJqb2JJZCI6MTMwMDUyMDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+            "company": "Grupo Boticário",
+            "handle": "@grupo-boticario",
+            "title": "Backend Java/Kotlin Especialista II (E-commerce)",
+            "seniority": "Especialista",
+            "stacks": [
+              "Java",
+              "Kotlin",
+              "Spring Boot"
+            ],
+            "category": "Back-End & Engenharia",
+            "source": "Gupy",
+            "postedAt": "2026-12-15",
+            "isRecognized": true,
+            "score": 48.5
+          },
+          {
+            "url": "https://girotech.gupy.io/job/eyJqb2JJZCI6MTI4MDMzMjMsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar",
+            "company": "Giro.Tech",
+            "handle": "@giro-tech",
+            "title": "Desenvolvedor Backend Pleno (PJ R$ 5.198 + Caju)",
+            "seniority": "Pleno",
+            "stacks": [
+              "Java",
+              "Spring Boot",
+              "SQL"
+            ],
+            "category": "Back-End & Engenharia",
+            "source": "Gupy",
+            "postedAt": "2026-11-07",
+            "isRecognized": false,
+            "score": 38
+          }
+        ]
+      },
+      {
+        "eyebrow": "// trilha_02 · vagas verificadas",
+        "heading": "Full Stack · Java & Node.js",
+        "jobs": [
+          {
+            "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwMzA5MjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+            "company": "FCamara",
+            "handle": "@fcamara",
+            "title": "Desenvolvedor Full Stack Java/React",
+            "seniority": "Sênior",
+            "stacks": [
+              "Java",
+              "React",
+              "Azure"
+            ],
+            "category": "Full Stack & Produto",
+            "source": "Gupy",
+            "postedAt": "2026-12-14",
+            "isRecognized": true,
+            "score": 45.42
+          },
+          {
+            "url": "https://akross.gupy.io/job/eyJqb2JJZCI6MTI5OTU2NDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+            "company": "Akross",
+            "handle": "@akross",
+            "title": "Desenvolvedor(a) Fullstack Pleno (React / Node.js)",
+            "seniority": "Pleno",
+            "stacks": [
+              "React",
+              "Node.js",
+              "NestJS"
+            ],
+            "category": "Full Stack & Produto",
+            "source": "Gupy",
+            "postedAt": "2026-12-15",
+            "isRecognized": false,
+            "score": 34.42
+          }
+        ]
+      },
+      {
+        "eyebrow": "// trilha_03 · vagas verificadas",
+        "heading": "Go / Angular · Mobile",
+        "jobs": [
+          {
+            "url": "https://programathor.com.br/jobs/33991-desenvolvedor-a-full-stack-senior-go-angular",
+            "company": "PureCode IT",
+            "handle": "@purecode-it",
+            "title": "Desenvolvedor(a) Full Stack Sênior (Go + Angular)",
+            "seniority": "Sênior",
+            "stacks": [
+              "Golang",
+              "Angular",
+              "Docker"
+            ],
+            "category": "Full Stack & Produto",
+            "source": "ProgramaThor",
+            "postedAt": "2026-12-16",
+            "isRecognized": false,
+            "score": 31.42
+          },
+          {
+            "url": "https://spread.gupy.io/job/eyJqb2JJZCI6MTMwMDk3MDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+            "company": "Spread Tecnologia",
+            "handle": "@spread-tecnologia",
+            "title": "Desenvolvedor React Native Sênior",
+            "seniority": "Sênior",
+            "stacks": [
+              "React Native",
+              "Android SDK",
+              "RESTful"
+            ],
+            "category": "Mobile & Apps",
+            "source": "Gupy",
+            "postedAt": "2026-12-09",
+            "isRecognized": false,
+            "score": 28.42
+          }
+        ]
+      },
+      {
+        "eyebrow": "// trilha_04 · vagas verificadas",
+        "heading": "Dados · SQL & Python",
+        "jobs": [
+          {
+            "url": "https://vempraquod.gupy.io/job/eyJqb2JJZCI6MTI4NjUwMTAsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar",
+            "company": "Quod",
+            "handle": "@quod",
+            "title": "Analista de Dados Pleno",
+            "seniority": "Pleno",
+            "stacks": [
+              "SQL",
+              "Python",
+              "ETL / Datalake"
+            ],
+            "category": "Dados, Cloud & IA",
+            "source": "Gupy",
+            "postedAt": "2026-12-04",
+            "isRecognized": false,
+            "score": 26.42
+          },
+          {
+            "url": "https://zallpy.inhire.app/vagas/3c1cbb0c-90e7-4446-9471-266165688d7b/analista-de-dados-pl",
+            "company": "Zallpy Digital",
+            "handle": "@zallpy-digital",
+            "title": "Analista de Dados Pleno",
+            "seniority": "Pleno",
+            "stacks": [
+              "SQL",
+              "Python / Pandas",
+              "Power BI"
+            ],
+            "category": "Dados, Cloud & IA",
+            "source": "InHire",
+            "postedAt": "2026-12-04",
+            "isRecognized": false,
+            "score": 25.42
+          }
+        ]
+      }
+    ],
+    "caption": "Grupo Boticário, FCamara, Giro.Tech, Akross e mais 4 empresas estão com vagas 100% remotas abertas hoje para trabalhar de qualquer estado do Brasil.\n\nChecamos todas as páginas oficiais antes de fechar esta edição para deixar de fora vagas encerradas e anúncios com presencial escondido na descrição.\n\nVagas da edição de hoje (17.dez):\n- Grupo Boticário: Backend Java/Kotlin Especialista II (Spring Boot, Postgres e MongoDB)\n- Giro.Tech: Desenvolvedor Backend Pleno (Java, Spring Boot, SQL, PJ R$ 5.198 + R$ 1.424 no Caju)\n- FCamara: Desenvolvedor Full Stack Java/React Sênior (Azure, Docker e mensageria)\n- Akross: Desenvolvedor(a) Fullstack Pleno (React, Node.js, NestJS e Chatbots)\n- PureCode IT: Desenvolvedor(a) Full Stack Sênior (Golang, Angular e Docker)\n- Spread Tecnologia: Desenvolvedor React Native Sênior (Android SDK e APIs RESTful)\n- Quod: Analista de Dados Pleno (SQL, Python, ETL e Datalake)\n- Zallpy Digital: Analista de Dados Pleno (SQL, Python, Pandas e Power BI)\n\nComo acessar os links diretos:\nComente REMOTO aqui embaixo para receber a lista clicável na DM, ou abra pelo link fixo na bio @devremoto.br. Vendo pelo celular? Salve este carrossel na bandeirinha para aplicar depois pelo computador.\n\nQual stack e nível você quer ver no radar de amanhã? Escreve aqui nos comentários.\n\n#vagasremotas #trabalhoremoto #homeofficebrasil #vagastech #desenvolvedor #devremoto"
+  },
+  {
     "date": "2026-12-16",
     "generatedAt": "2026-12-16T14:04:00.000Z",
     "dateLabel": "16.dez",
