@@ -1,0 +1,319 @@
+{
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T14:05:00.000Z",
+  "dateLabel": "19.dez",
+  "count": 8,
+  "hook": {
+    "angle": "speed-apply",
+    "headline": "Abertas hoje: 8 vagas tech 100% remotas no Brasil.",
+    "lead": "Aplicar cedo melhora suas chances na triagem. Checamos cada página oficial hoje para cortar links encerrados e híbrido disfarçado."
+  },
+  "uniqueStacks": [
+    "Ruby / Go",
+    "Java / .NET",
+    "React / Next.js",
+    "Python / AWS"
+  ],
+  "senioritySummary": "Pleno → Especialista",
+  "jobs": [
+    {
+      "url": "https://nuvemshop-tiendanube.inhire.app/vagas/2d815d10-3b74-417e-b2ea-f23edb4376a2/staff-software-engineer-backend",
+      "company": "Nuvemshop",
+      "handle": "@nuvemshop",
+      "title": "Staff Software Engineer - Backend",
+      "seniority": "Especialista",
+      "stacks": [
+        "Node.js / Java",
+        "PHP",
+        "Cloud"
+      ],
+      "category": "Back-End & Engenharia",
+      "source": "InHire",
+      "postedAt": "2026-12-15",
+      "isRecognized": true,
+      "score": 52
+    },
+    {
+      "url": "https://clicksign.gupy.io/job/eyJqb2JJZCI6MTMwMjk3NDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "company": "Clicksign",
+      "handle": "@clicksign",
+      "title": "Desenvolvedor(a) Backend Sênior (Ruby ou Go)",
+      "seniority": "Sênior",
+      "stacks": [
+        "Ruby on Rails",
+        "Golang",
+        "AWS / K8s"
+      ],
+      "category": "Back-End & Engenharia",
+      "source": "Gupy",
+      "postedAt": "2026-12-14",
+      "isRecognized": true,
+      "score": 50
+    },
+    {
+      "url": "https://riachuelo.inhire.app/vagas/9601e3a3-68a3-4ea7-aa9c-c6d1ac4d0923/analista-de-sistemas-senior",
+      "company": "Riachuelo",
+      "handle": "@riachuelo",
+      "title": "Analista de Sistemas Sênior (Java E-commerce)",
+      "seniority": "Sênior",
+      "stacks": [
+        "Java",
+        "Kafka",
+        "Redis"
+      ],
+      "category": "Java, .NET & Enterprise",
+      "source": "InHire",
+      "postedAt": "2026-12-14",
+      "isRecognized": true,
+      "score": 49
+    },
+    {
+      "url": "https://portaltelemedicina.vagas.solides.com.br/vaga/966819?origem=remotar",
+      "company": "Portal Telemedicina",
+      "handle": "@portal-telemedicina",
+      "title": "Tech Lead Back End C# / Sênior (PJ)",
+      "seniority": "Especialista",
+      "stacks": [
+        "C# / .NET",
+        "Kafka / Redis",
+        "Kubernetes"
+      ],
+      "category": "Java, .NET & Enterprise",
+      "source": "Sólides",
+      "postedAt": "2026-12-15",
+      "isRecognized": true,
+      "score": 48
+    },
+    {
+      "url": "https://carreiras-semantix.inhire.app/vagas/d0a41bfa-1508-4d0c-945d-37187ea05b8b/desenvolvedora-front-end-react-nextjs",
+      "company": "Semantix",
+      "handle": "@semantix",
+      "title": "Desenvolvedor(a) Front-end (React / Next.js)",
+      "seniority": "Pleno / Sênior",
+      "stacks": [
+        "React",
+        "Next.js",
+        "TypeScript"
+      ],
+      "category": "Front-End & Interfaces",
+      "source": "InHire",
+      "postedAt": "2026-12-14",
+      "isRecognized": true,
+      "score": 46
+    },
+    {
+      "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTMwMTQ5MDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "company": "Stefanini",
+      "handle": "@stefanini",
+      "title": "Desenvolvedor(a) Java/.NET (foco em SRE)",
+      "seniority": "Pleno / Sênior",
+      "stacks": [
+        "Java / Spring",
+        "C# / .NET",
+        "GitLab CI/CD"
+      ],
+      "category": "QA, Testes & DevOps",
+      "source": "Gupy",
+      "postedAt": "2026-12-15",
+      "isRecognized": true,
+      "score": 45
+    },
+    {
+      "url": "https://job-boards.greenhouse.io/encora10/jobs/5327403007?t=3253f722teu",
+      "company": "Encora",
+      "handle": "@encora",
+      "title": "Senior Data Engineer (Python / Snowflake)",
+      "seniority": "Sênior",
+      "stacks": [
+        "Python",
+        "Snowflake",
+        "AWS / Terraform"
+      ],
+      "category": "Dados, Cloud & IA",
+      "source": "Greenhouse",
+      "postedAt": "2026-12-15",
+      "isRecognized": true,
+      "score": 44
+    },
+    {
+      "url": "https://vempranexdom.gupy.io/job/eyJqb2JJZCI6MTI5OTA4MjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "company": "Nexdom Healthtech",
+      "handle": "@nexdom-healthtech",
+      "title": "Desenvolvedor Pleno (PL/SQL & Bancos)",
+      "seniority": "Pleno",
+      "stacks": [
+        "PL/SQL",
+        "Modelagem",
+        "BDD / TDD"
+      ],
+      "category": "Dados, Cloud & IA",
+      "source": "Gupy",
+      "postedAt": "2026-12-14",
+      "isRecognized": false,
+      "score": 40
+    }
+  ],
+  "slidesPairs": [
+    {
+      "eyebrow": "// trilha_01 · vagas verificadas",
+      "heading": "Back-End · Alta Escala",
+      "jobs": [
+        {
+          "url": "https://nuvemshop-tiendanube.inhire.app/vagas/2d815d10-3b74-417e-b2ea-f23edb4376a2/staff-software-engineer-backend",
+          "company": "Nuvemshop",
+          "handle": "@nuvemshop",
+          "title": "Staff Software Engineer - Backend",
+          "seniority": "Especialista",
+          "stacks": [
+            "Node.js / Java",
+            "PHP",
+            "Cloud"
+          ],
+          "category": "Back-End & Engenharia",
+          "source": "InHire",
+          "postedAt": "2026-12-15",
+          "isRecognized": true,
+          "score": 52
+        },
+        {
+          "url": "https://clicksign.gupy.io/job/eyJqb2JJZCI6MTMwMjk3NDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+          "company": "Clicksign",
+          "handle": "@clicksign",
+          "title": "Desenvolvedor(a) Backend Sênior (Ruby ou Go)",
+          "seniority": "Sênior",
+          "stacks": [
+            "Ruby on Rails",
+            "Golang",
+            "AWS / K8s"
+          ],
+          "category": "Back-End & Engenharia",
+          "source": "Gupy",
+          "postedAt": "2026-12-14",
+          "isRecognized": true,
+          "score": 50
+        }
+      ]
+    },
+    {
+      "eyebrow": "// trilha_02 · vagas verificadas",
+      "heading": "Java · .NET & Arquitetura",
+      "jobs": [
+        {
+          "url": "https://riachuelo.inhire.app/vagas/9601e3a3-68a3-4ea7-aa9c-c6d1ac4d0923/analista-de-sistemas-senior",
+          "company": "Riachuelo",
+          "handle": "@riachuelo",
+          "title": "Analista de Sistemas Sênior (Java E-commerce)",
+          "seniority": "Sênior",
+          "stacks": [
+            "Java",
+            "Kafka",
+            "Redis"
+          ],
+          "category": "Java, .NET & Enterprise",
+          "source": "InHire",
+          "postedAt": "2026-12-14",
+          "isRecognized": true,
+          "score": 49
+        },
+        {
+          "url": "https://portaltelemedicina.vagas.solides.com.br/vaga/966819?origem=remotar",
+          "company": "Portal Telemedicina",
+          "handle": "@portal-telemedicina",
+          "title": "Tech Lead Back End C# / Sênior (PJ)",
+          "seniority": "Especialista",
+          "stacks": [
+            "C# / .NET",
+            "Kafka / Redis",
+            "Kubernetes"
+          ],
+          "category": "Java, .NET & Enterprise",
+          "source": "Sólides",
+          "postedAt": "2026-12-15",
+          "isRecognized": true,
+          "score": 48
+        }
+      ]
+    },
+    {
+      "eyebrow": "// trilha_03 · vagas verificadas",
+      "heading": "Front-End · DevOps & SRE",
+      "jobs": [
+        {
+          "url": "https://carreiras-semantix.inhire.app/vagas/d0a41bfa-1508-4d0c-945d-37187ea05b8b/desenvolvedora-front-end-react-nextjs",
+          "company": "Semantix",
+          "handle": "@semantix",
+          "title": "Desenvolvedor(a) Front-end (React / Next.js)",
+          "seniority": "Pleno / Sênior",
+          "stacks": [
+            "React",
+            "Next.js",
+            "TypeScript"
+          ],
+          "category": "Front-End & Interfaces",
+          "source": "InHire",
+          "postedAt": "2026-12-14",
+          "isRecognized": true,
+          "score": 46
+        },
+        {
+          "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTMwMTQ5MDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+          "company": "Stefanini",
+          "handle": "@stefanini",
+          "title": "Desenvolvedor(a) Java/.NET (foco em SRE)",
+          "seniority": "Pleno / Sênior",
+          "stacks": [
+            "Java / Spring",
+            "C# / .NET",
+            "GitLab CI/CD"
+          ],
+          "category": "QA, Testes & DevOps",
+          "source": "Gupy",
+          "postedAt": "2026-12-15",
+          "isRecognized": true,
+          "score": 45
+        }
+      ]
+    },
+    {
+      "eyebrow": "// trilha_04 · vagas verificadas",
+      "heading": "Dados · Cloud & Healthtech",
+      "jobs": [
+        {
+          "url": "https://job-boards.greenhouse.io/encora10/jobs/5327403007?t=3253f722teu",
+          "company": "Encora",
+          "handle": "@encora",
+          "title": "Senior Data Engineer (Python / Snowflake)",
+          "seniority": "Sênior",
+          "stacks": [
+            "Python",
+            "Snowflake",
+            "AWS / Terraform"
+          ],
+          "category": "Dados, Cloud & IA",
+          "source": "Greenhouse",
+          "postedAt": "2026-12-15",
+          "isRecognized": true,
+          "score": 44
+        },
+        {
+          "url": "https://vempranexdom.gupy.io/job/eyJqb2JJZCI6MTI5OTA4MjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+          "company": "Nexdom Healthtech",
+          "handle": "@nexdom-healthtech",
+          "title": "Desenvolvedor Pleno (PL/SQL & Bancos)",
+          "seniority": "Pleno",
+          "stacks": [
+            "PL/SQL",
+            "Modelagem",
+            "BDD / TDD"
+          ],
+          "category": "Dados, Cloud & IA",
+          "source": "Gupy",
+          "postedAt": "2026-12-14",
+          "isRecognized": false,
+          "score": 40
+        }
+      ]
+    }
+  ],
+  "caption": "Nuvemshop, Clicksign, Riachuelo, Portal Telemedicina e mais 4 empresas estão com vagas 100% remotas abertas hoje no Brasil.\n\nAbrimos cada página oficial antes de fechar esta edição para cortar vagas já encerradas e anúncios marcados como remotos que escondiam dias presenciais na descrição.\n\nVagas verificadas de hoje (19.dez):\n- Nuvemshop: Staff Software Engineer Backend (Node.js, Java, PHP e Cloud)\n- Clicksign: Desenvolvedor(a) Backend Sênior (Ruby on Rails ou Golang, AWS e Kubernetes)\n- Riachuelo: Analista de Sistemas Sênior E-commerce (Java, Kafka, Redis e Azure CI/CD)\n- Portal Telemedicina: Tech Lead Back End C# / Sênior PJ (ASP.NET Core, CQRS, Kafka e Kubernetes)\n- Semantix: Desenvolvedor(a) Front-end (React, Next.js, TypeScript e GraphQL)\n- Stefanini: Desenvolvedor(a) Java e .NET com foco em SRE (Spring Boot, ASP.NET Core e GitLab CI/CD)\n- Encora: Senior Data Engineer (Python, Snowflake, AWS e Terraform)\n- Nexdom Healthtech: Desenvolvedor Pleno (PL/SQL, modelagem relacional, BDD e TDD)\n\nComo pegar os links diretos:\nComente REMOTO aqui embaixo para receber a lista clicável na DM, ou abra pelo link fixo na bio @devremoto.br. Vendo pelo celular? Salve o post na bandeirinha para aplicar depois pelo computador.\n\nQual stack e nível você quer ver no próximo radar? Conta aqui nos comentários.\n\n#vagasremotas #trabalhoremoto #homeofficebrasil #vagastech #desenvolvedor #devremoto"
+}
